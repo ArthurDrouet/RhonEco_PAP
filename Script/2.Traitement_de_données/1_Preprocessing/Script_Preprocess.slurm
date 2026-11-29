@@ -43,9 +43,10 @@ shopt -s nullglob
 ### 1. Paths and working directory ####
 echo "- [STEP 1] : Paths and working directory - "
 
-WORKDIR="/beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa"
+WORKDIR="/mnt/d/CDD INRAE/RhonEco_PAP"
+
 ## - Choix du jeu de donneé - ##
-DATA="Raw_miniData" # Options : Raw_data, Raw_miniData
+DATA="Raw_Data" # Options : Raw_data, Raw_miniData
 # Raw_data = donnée
 # Raw_miniData = petit jeu de donnée pour les tests
 
@@ -56,7 +57,7 @@ OUTDIR="$WORKDIR/Results/2.Traitement_de_données/$DATA/1_Preprocessing"
 echo "Chemin d'écriture : $OUTDIR "
 
 ## - Quality checks (FastQC and MultiQC): choisir "YES" or "NO" - ##
-RUN_QUALITY_CHECK="YES"
+RUN_QUALITY_CHECK="NO"
 echo " Quality Check activé ? : $RUN_QUALITY_CHECK "
 
 # Log directory
@@ -89,7 +90,7 @@ case "$RUN_QUALITY_CHECK" in
 esac
 
 # Environnement directory
-ENVDIR="/beegfs/home/adrouet/Env"
+ENVDIR="$WORKDIR/Env"
 
 # Environnement logiciel
 CUTADAPT_SIF="$ENVDIR/cutadapt_3.5.sif"
@@ -258,7 +259,7 @@ for R1 in "${R1_FILES[@]}"; do
       # Réplicat A
       echo "Demultiplexing replicate A for taxon : $TAX for sample : $SAMPLE"
 
-      apptainer exec --bind /beegfs:/beegfs "$CUTADAPT_SIF" \
+      apptainer exec --bind "$WORKDIR:$WORKDIR" "$CUTADAPT_SIF" \
         cutadapt \
           -j 8 \
           -e 0 \
@@ -274,7 +275,7 @@ for R1 in "${R1_FILES[@]}"; do
       # Réplicat B
       echo "Demultiplexing replicate B for taxon : $TAX for sample : $SAMPLE"
 
-      apptainer exec --bind /beegfs:/beegfs "$CUTADAPT_SIF" \
+      apptainer exec --bind "$WORKDIR:$WORKDIR" "$CUTADAPT_SIF" \
         cutadapt \
           -j 8 \
           -e 0 \
@@ -290,7 +291,7 @@ for R1 in "${R1_FILES[@]}"; do
       # Réplicat C
       echo "Demultiplexing replicate C for taxon : $TAX for sample : $SAMPLE"
 
-      apptainer exec --bind /beegfs:/beegfs "$CUTADAPT_SIF" \
+      apptainer exec --bind "$WORKDIR:$WORKDIR" "$CUTADAPT_SIF" \
         cutadapt \
           -j 8 \
           -e 0 \
@@ -312,7 +313,7 @@ for R1 in "${R1_FILES[@]}"; do
     # Réplicat A
     echo "Demultiplexing replicate A of the sample : $SAMPLE"
 
-    apptainer exec --bind /beegfs:/beegfs "$CUTADAPT_SIF" \
+    apptainer exec --bind "$WORKDIR:$WORKDIR" "$CUTADAPT_SIF" \
       cutadapt \
         -j 8 \
         -e 0 \
@@ -328,7 +329,7 @@ for R1 in "${R1_FILES[@]}"; do
     # Réplicat B
     echo "Demultiplexing replicate B of the sample : $SAMPLE"
 
-    apptainer exec --bind /beegfs:/beegfs "$CUTADAPT_SIF" \
+    apptainer exec --bind "$WORKDIR:$WORKDIR" "$CUTADAPT_SIF" \
       cutadapt \
         -j 8 \
         -e 0 \
@@ -344,7 +345,7 @@ for R1 in "${R1_FILES[@]}"; do
     # Réplicat C
     echo "Demultiplexing replicate C of the sample : $SAMPLE"
 
-    apptainer exec --bind /beegfs:/beegfs "$CUTADAPT_SIF" \
+    apptainer exec --bind "$WORKDIR:$WORKDIR" "$CUTADAPT_SIF" \
       cutadapt \
         -j 8 \
         -e 0 \
@@ -406,7 +407,7 @@ for R1 in "${R1_FILES[@]}"; do
     fi
 
     # Remove Primer
-    apptainer exec --bind /beegfs:/beegfs "$CUTADAPT_SIF" \
+    apptainer exec --bind "$WORKDIR:$WORKDIR" "$CUTADAPT_SIF" \
       cutadapt \
         -j 8 \
         -e 2 \
@@ -426,105 +427,105 @@ echo "- [STEP 5] : Number of reads -"
 COUNTFILE="$COUNTDIR/NumberReads.tsv"
 SUMMARYFILE="$COUNTDIR/Reads_Summary.tsv"
 
-# Autoriser les tableaux de fichiers vides si aucun fichier ne correspond au motif
 shopt -s nullglob
-
-# Récupérer les fichiers bruts
 RAW_R1_FILES=("$INDIR"/*_R1_001.fastq.gz)
 
 if (( ${#RAW_R1_FILES[@]} == 0 )); then
-  echo "Aucun fichier R1 brut trouvé dans $INDIR" >&2
-  exit 1
+    echo "Aucun fichier R1 brut trouvé dans $INDIR" >&2
+    exit 1
 fi
 
-echo -e "Stage\tSample\tTaxon\tReplicate\tR1_reads\tR2_reads" > "$COUNTFILE"
+write_read_counts() {
+    local stage="$1" sample="$2" taxon="$3" replicate="$4"
+    local r1="$5" r2="$6"
+    local file reads_r1 reads_r2
 
-# Pour chaque échantillon
+    for file in "$r1" "$r2"; do
+        if [[ ! -s "$file" ]]; then
+            echo "FASTQ gzip manquant ou de taille nulle : $file" >&2
+            return 1
+        fi
+    done
+
+    reads_r1="$(count_pairs_gz "$r1")" || return 1
+    reads_r2="$(count_pairs_gz "$r2")" || return 1
+
+    if [[ ! "$reads_r1" =~ ^[0-9]+$ || ! "$reads_r2" =~ ^[0-9]+$ ||
+          "$reads_r1" != "$reads_r2" ]]; then
+        printf 'Comptage invalide ou incohérent : %s (%s), %s (%s)\n' \
+            "$r1" "$reads_r1" "$r2" "$reads_r2" >&2
+        return 1
+    fi
+
+    printf '%s\t%s\t%s\t%s\t%s\t%s\n' \
+        "$stage" "$sample" "$taxon" "$replicate" "$reads_r1" "$reads_r2" \
+        >> "$COUNTFILE"
+}
+
+printf 'Stage\tSample\tTaxon\tReplicate\tR1_reads\tR2_reads\n' > "$COUNTFILE"
+
 for RAW_R1 in "${RAW_R1_FILES[@]}"; do
+    SAMPLE="$(sample_name_from_r1 "$RAW_R1")"
+    RAW_R2="${RAW_R1%_R1_001.fastq.gz}_R2_001.fastq.gz"
 
-  SAMPLE="$(sample_name_from_r1 "$RAW_R1")"
-  RAW_R2="${RAW_R1%_R1_001.fastq.gz}_R2_001.fastq.gz"
+    echo "Counting reads for sample : $SAMPLE"
+    write_read_counts Raw "$SAMPLE" NA NA "$RAW_R1" "$RAW_R2"
 
-  if [[ ! -f "$RAW_R2" ]]; then
-    echo "Fichier R2 manquant : $RAW_R2" >&2
-    exit 1
-  fi
+    if [[ "$SAMPLE" == RH* ]]; then
+        TAXA=(DIA INSE FISH)
+    else
+        TAXA=(DIA)
+    fi
 
-  echo "Counting reads for sample : $SAMPLE"
-
-    # 1. Raw
-    echo -e "Raw\t${SAMPLE}\tNA\tNA\t$(count_pairs_gz "$RAW_R1")\t$(count_pairs_gz "$RAW_R2")" >> "$COUNTFILE"
-
-    # 2. Demultiplexed : A, B et C
-    for REP in A B C; do
-
+    for TAX in "${TAXA[@]}"; do
         if [[ "$SAMPLE" == RH* ]]; then
-            PREFIX="${SAMPLE}_${TAX}_${REP}"
+            TAX_PREFIX="${SAMPLE}_${TAX}"
+            NOTAG_R1="$DEMULTDIR/${TAX_PREFIX}_R1_NoTag.fastq.gz"
+            NOTAG_R2="$DEMULTDIR/${TAX_PREFIX}_R2_NoTag.fastq.gz"
         else
-            PREFIX="${SAMPLE}_${REP}"
+            TAX_PREFIX="$SAMPLE"
+            NOTAG_R1="$DEMULTDIR/${SAMPLE}_NoTag_R1.fastq.gz"
+            NOTAG_R2="$DEMULTDIR/${SAMPLE}_NoTag_R2.fastq.gz"
         fi
 
-        DEMULT_R1="$DEMULTDIR/${PREFIX}_R1_Demultiplexed.fastq.gz"
-        DEMULT_R2="$DEMULTDIR/${PREFIX}_R2_Demultiplexed.fastq.gz"
+        for REP in A B C; do
+            PREFIX="${TAX_PREFIX}_${REP}"
 
-        echo -e "Demultiplexed\t${SAMPLE}\t${TAX}\t${REP}\t$(count_pairs_gz "$DEMULT_R1")\t$(count_pairs_gz "$DEMULT_R2")" >> "$COUNTFILE"
+            write_read_counts Demultiplexed "$SAMPLE" "$TAX" "$REP" \
+                "$DEMULTDIR/${PREFIX}_R1_Demultiplexed.fastq.gz" \
+                "$DEMULTDIR/${PREFIX}_R2_Demultiplexed.fastq.gz"
 
-        # RemovePrimer
-        REMOVE_R1="$RMPRIMERDIR/${PREFIX}_R1_RemovePrimer.fastq.gz"
-        REMOVE_R2="$RMPRIMERDIR/${PREFIX}_R2_RemovePrimer.fastq.gz"
+            write_read_counts RemovePrimer "$SAMPLE" "$TAX" "$REP" \
+                "$RMPRIMERDIR/${PREFIX}_R1_RemovePrimer.fastq.gz" \
+                "$RMPRIMERDIR/${PREFIX}_R2_RemovePrimer.fastq.gz"
+        done
 
-        echo -e "RemovePrimer\t${SAMPLE}\t${TAX}\t${REP}\t$(count_pairs_gz "$REMOVE_R1")\t$(count_pairs_gz "$REMOVE_R2")" >> "$COUNTFILE"
-
+        write_read_counts NoTag "$SAMPLE" "$TAX" NA "$NOTAG_R1" "$NOTAG_R2"
     done
-
-    # 3. NoTag final uniquement
-    if [[ "$SAMPLE" == RH* ]]; then
-        NOTAG_R1="$DEMULTDIR/${SAMPLE}_${TAX}_R1_NoTag.fastq.gz"
-        NOTAG_R2="$DEMULTDIR/${SAMPLE}_${TAX}_R2_NoTag.fastq.gz"
-    else
-        NOTAG_R1="$DEMULTDIR/${SAMPLE}_NoTag_R1.fastq.gz"
-        NOTAG_R2="$DEMULTDIR/${SAMPLE}_NoTag_R2.fastq.gz"
-    fi
-
-    echo -e "NoTag\t${SAMPLE}\t${TAX}\tNA\t$(count_pairs_gz "$NOTAG_R1")\t$(count_pairs_gz "$NOTAG_R2")" >> "$COUNTFILE"
-
-    done
-
-    # 4. NoTag final (lectures non attribuées après A, B et C)
-    if [[ "$SAMPLE" == RH* ]]; then
-      NOTAG_R1="$DEMULTDIR/${SAMPLE}_${TAX}_R1_NoTag.fastq.gz"
-      NOTAG_R2="$DEMULTDIR/${SAMPLE}_${TAX}_R2_NoTag.fastq.gz"
-    else
-      NOTAG_R1="$DEMULTDIR/${SAMPLE}_NoTag_R1.fastq.gz"
-      NOTAG_R2="$DEMULTDIR/${SAMPLE}_NoTag_R2.fastq.gz"
-    fi
-
-    if [[ ! -f "$NOTAG_R1" || ! -f "$NOTAG_R2" ]]; then
-      echo "Fichier NoTag final manquant pour ${SAMPLE} - ${TAX}." >&2
-      exit 1
-    fi
-
-    echo -e "NoTag\t${SAMPLE}\t${TAX}\tNA\t$(count_pairs_gz "$NOTAG_R1")\t$(count_pairs_gz "$NOTAG_R2")" >> "$COUNTFILE"
-
-
-# Totaux globaux par étape
-echo -e "Stage\tTotal_R1\tTotal_R2" > "$SUMMARYFILE"
-
-for STAGE in Raw Demultiplexed RemovePrimer NoTag; do
-
-  SUM_R1=$(awk -F'\t' -v s="$STAGE" '$1==s {sum+=$5} END{print sum+0}' "$COUNTFILE")
-  SUM_R2=$(awk -F'\t' -v s="$STAGE" '$1==s {sum+=$6} END{print sum+0}' "$COUNTFILE")
-
-  echo -e "${STAGE}\t${SUM_R1}\t${SUM_R2}" >> "$SUMMARYFILE"
-
 done
 
-echo "Nombre de reads par échantillon (fichier : $COUNTFILE) :"
+# Totaux par étape
+awk -F '\t' '
+    BEGIN {
+        OFS = "\t"
+        print "Stage", "Total_R1", "Total_R2"
+    }
+    NR > 1 {
+        r1[$1] += $5
+        r2[$1] += $6
+    }
+    END {
+        print "Raw", r1["Raw"] + 0, r2["Raw"] + 0
+        print "Demultiplexed", r1["Demultiplexed"] + 0, r2["Demultiplexed"] + 0
+        print "RemovePrimer", r1["RemovePrimer"] + 0, r2["RemovePrimer"] + 0
+    }
+' "$COUNTFILE" > "$SUMMARYFILE"
+
+echo "Nombre de reads par échantillon : $COUNTFILE"
 cat "$COUNTFILE"
 
-echo "Totaux par étape (fichier : $SUMMARYFILE) :"
+echo "Totaux par étape : $SUMMARYFILE"
 cat "$SUMMARYFILE"
-
 
 ### 6. FastQC ####
 
