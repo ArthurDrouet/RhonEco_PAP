@@ -1,0 +1,220 @@
+This is cutadapt 3.5 with Python 3.10.6
+Command line parameters: -j 8 -e 2 --no-indels -Z --action=none -a DIAT=ATTCCAGCTCCAATAGCGTA;min_overlap=20 -A DIAT=CTTTRAACRCKCTRATTTYTTCAC;min_overlap=24 -a INSE=RGACGAGAAGACCCTATARA;min_overlap=20 -A INSE=ACGCTGTTATCCCTAARGTA;min_overlap=20 -a FISH=ACACCGCCCGTCACTCT;min_overlap=17 -A FISH=CTTCCGGTACACTTACCATG;min_overlap=20 -o /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2/1_TaxaDemultiplexing/RH24SEDLTS-PAP1-R1S4/{name1}_{name2}_R1.fastq.gz -p /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2/1_TaxaDemultiplexing/RH24SEDLTS-PAP1-R1S4/{name1}_{name2}_R2.fastq.gz /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Data/Raw_Data/RH24SEDLTS-PAP1-R1S4_S227_L001_R1_001.fastq.gz /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Data/Raw_Data/RH24SEDLTS-PAP1-R1S4_S227_L001_R2_001.fastq.gz
+Processing reads on 8 cores in paired-end mode ...
+Finished in 1.96 s (16 µs/read; 3.67 M reads/minute).
+
+=== Summary ===
+
+Total read pairs processed:            120,105
+  Read 1 with adapter:                 112,990 (94.1%)
+  Read 2 with adapter:                 111,935 (93.2%)
+Pairs written (passing filters):       120,105 (100.0%)
+
+Total basepairs processed:    42,036,750 bp
+  Read 1:    21,018,375 bp
+  Read 2:    21,018,375 bp
+Total written (filtered):     42,036,750 bp (100.0%)
+  Read 1:    21,018,375 bp
+  Read 2:    21,018,375 bp
+
+=== First read: Adapter DIAT ===
+
+Sequence: ATTCCAGCTCCAATAGCGTA; Type: regular 3'; Length: 20; Trimmed: 81316 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.2%
+  C: 99.6%
+  G: 0.0%
+  T: 0.2%
+  none/other: 0.0%
+WARNING:
+    The adapter is preceded by 'C' extremely often.
+    The provided adapter sequence could be incomplete at its 5' end.
+    Ignore this warning when trimming primers.
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+157	1	0.0	2	1
+159	1	0.0	2	1
+165	3	0.0	2	3
+166	92	0.0	2	62 18 12
+167	79948	0.0	2	78880 1014 54
+168	1039	0.0	2	850 117 72
+169	183	0.0	2	171 6 6
+170	24	0.0	2	15 7 2
+171	8	0.0	2	5 3
+172	5	0.0	2	4 0 1
+173	6	0.0	2	4 1 1
+174	3	0.0	2	1 1 1
+175	3	0.0	2	1 2
+
+
+=== First read: Adapter INSE ===
+
+Sequence: RGACGAGAAGACCCTATARA; Type: regular 3'; Length: 20; Trimmed: 12052 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.1%
+  C: 51.2%
+  G: 0.1%
+  T: 48.6%
+  none/other: 0.0%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+159	1	0.0	2	1
+166	29	0.0	2	22 6 1
+167	11855	0.0	2	11645 204 6
+168	152	0.0	2	136 12 4
+169	9	0.0	2	9
+170	4	0.0	2	3 0 1
+171	1	0.0	2	1
+172	1	0.0	2	1
+
+
+=== First read: Adapter FISH ===
+
+Sequence: ACACCGCCCGTCACTCT; Type: regular 3'; Length: 17; Trimmed: 19622 times
+
+Minimum overlap: 17
+No. of allowed errors:
+1-7 bp: 0; 8-16 bp: 1; 17 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.2%
+  C: 93.8%
+  G: 0.0%
+  T: 6.0%
+  none/other: 0.0%
+WARNING:
+    The adapter is preceded by 'C' extremely often.
+    The provided adapter sequence could be incomplete at its 5' end.
+    Ignore this warning when trimming primers.
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+153	1	0.0	2	1
+161	1	0.0	2	1
+162	1	0.0	2	0 1
+163	1	0.0	2	1
+164	1	0.0	2	1
+165	1	0.0	2	1
+166	22	0.0	2	14 6 2
+167	19343	0.0	2	18983 347 13
+168	225	0.0	2	215 7 3
+169	20	0.0	2	19 0 1
+170	2	0.0	2	1 1
+171	4	0.0	2	3 1
+
+
+=== Second read: Adapter DIAT ===
+
+Sequence: CTTTRAACRCKCTRATTTYTTCAC; Type: regular 3'; Length: 24; Trimmed: 80543 times
+
+Minimum overlap: 24
+No. of allowed errors:
+1-11 bp: 0; 12-23 bp: 1; 24 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.4%
+  C: 99.5%
+  G: 0.0%
+  T: 0.2%
+  none/other: 0.0%
+WARNING:
+    The adapter is preceded by 'C' extremely often.
+    The provided adapter sequence could be incomplete at its 5' end.
+    Ignore this warning when trimming primers.
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+128	2	0.0	2	0 0 2
+129	1	0.0	2	0 0 1
+139	1	0.0	2	0 0 1
+159	1	0.0	2	1
+160	1	0.0	2	1
+164	2	0.0	2	2
+166	121	0.0	2	78 11 32
+167	78997	0.0	2	77741 1146 110
+168	1155	0.0	2	828 251 76
+169	207	0.0	2	175 21 11
+170	25	0.0	2	14 6 5
+171	17	0.0	2	11 3 3
+172	6	0.0	2	4 1 1
+173	5	0.0	2	3 1 1
+174	2	0.0	2	1 0 1
+
+
+=== Second read: Adapter INSE ===
+
+Sequence: ACGCTGTTATCCCTAARGTA; Type: regular 3'; Length: 20; Trimmed: 11969 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.1%
+  C: 51.0%
+  G: 0.1%
+  T: 48.8%
+  none/other: 0.0%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+159	1	0.0	2	1
+165	1	0.0	2	0 1
+166	21	0.0	2	16 5
+167	11808	0.0	2	10622 1099 87
+168	127	0.0	2	118 4 5
+169	7	0.0	2	7
+170	2	0.0	2	2
+171	2	0.0	2	2
+
+
+=== Second read: Adapter FISH ===
+
+Sequence: CTTCCGGTACACTTACCATG; Type: regular 3'; Length: 20; Trimmed: 19423 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.0%
+  C: 15.4%
+  G: 0.0%
+  T: 84.5%
+  none/other: 0.0%
+WARNING:
+    The adapter is preceded by 'T' extremely often.
+    The provided adapter sequence could be incomplete at its 5' end.
+    Ignore this warning when trimming primers.
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+146	1	0.0	2	1
+159	1	0.0	2	0 0 1
+162	1	0.0	2	0 1
+164	1	0.0	2	1
+165	3	0.0	2	3
+166	54	0.0	2	48 3 3
+167	19180	0.0	2	18778 382 20
+168	165	0.0	2	118 26 21
+169	11	0.0	2	9 1 1
+170	4	0.0	2	2 0 2
+171	1	0.0	2	1
+173	1	0.0	2	1
+
+
+WARNING:
+    One or more of your adapter sequences may be incomplete.
+    Please see the detailed output above.

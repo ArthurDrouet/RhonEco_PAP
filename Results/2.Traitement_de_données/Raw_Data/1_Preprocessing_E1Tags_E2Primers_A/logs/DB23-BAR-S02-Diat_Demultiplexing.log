@@ -1,0 +1,83 @@
+This is cutadapt 3.5 with Python 3.10.6
+Command line parameters: -j 8 -e 1 --no-indels -g A=^GTCTCGTC -G A=^GTCTCGTC -g B=^GAACGACC -G B=^GAACGACC -g C=^CTACTTAC -G C=^CTACTTAC -o /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/1_Preprocessing_E1Tags_E2Primers_A/Demultiplexing/DB23-BAR-S02-Diat_TagCombinations/{name1}_{name2}_R1.fastq.gz -p /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/1_Preprocessing_E1Tags_E2Primers_A/Demultiplexing/DB23-BAR-S02-Diat_TagCombinations/{name1}_{name2}_R2.fastq.gz /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Data/Raw_Data/DB23-BAR-S02-Diat_S44_L001_R1_001.fastq.gz /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Data/Raw_Data/DB23-BAR-S02-Diat_S44_L001_R2_001.fastq.gz
+Processing reads on 8 cores in paired-end mode ...
+Finished in 1.12 s (20 µs/read; 2.94 M reads/minute).
+
+=== Summary ===
+
+Total read pairs processed:             54,872
+  Read 1 with adapter:                  50,376 (91.8%)
+  Read 2 with adapter:                  49,480 (90.2%)
+Pairs written (passing filters):        54,872 (100.0%)
+
+Total basepairs processed:    19,205,200 bp
+  Read 1:     9,602,600 bp
+  Read 2:     9,602,600 bp
+Total written (filtered):     18,406,352 bp (95.8%)
+  Read 1:     9,199,592 bp
+  Read 2:     9,206,760 bp
+
+=== First read: Adapter A ===
+
+Sequence: GTCTCGTC; Type: anchored 5'; Length: 8; Trimmed: 32581 times
+
+No. of allowed errors: 1
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+8	32581	0.8	1	31157 1424
+
+
+=== First read: Adapter B ===
+
+Sequence: GAACGACC; Type: anchored 5'; Length: 8; Trimmed: 17782 times
+
+No. of allowed errors: 1
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+8	17782	0.8	1	17176 606
+
+
+=== First read: Adapter C ===
+
+Sequence: CTACTTAC; Type: anchored 5'; Length: 8; Trimmed: 13 times
+
+No. of allowed errors: 1
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+8	13	0.8	1	12 1
+
+
+=== Second read: Adapter A ===
+
+Sequence: GTCTCGTC; Type: anchored 5'; Length: 8; Trimmed: 32994 times
+
+No. of allowed errors: 1
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+8	32994	0.8	1	31686 1308
+
+
+=== Second read: Adapter B ===
+
+Sequence: GAACGACC; Type: anchored 5'; Length: 8; Trimmed: 16462 times
+
+No. of allowed errors: 1
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+8	16462	0.8	1	15846 616
+
+
+=== Second read: Adapter C ===
+
+Sequence: CTACTTAC; Type: anchored 5'; Length: 8; Trimmed: 24 times
+
+No. of allowed errors: 1
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+8	24	0.8	1	13 11

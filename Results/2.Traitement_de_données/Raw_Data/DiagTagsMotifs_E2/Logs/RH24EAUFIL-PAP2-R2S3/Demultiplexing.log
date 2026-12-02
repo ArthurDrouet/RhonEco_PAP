@@ -1,0 +1,240 @@
+This is cutadapt 3.5 with Python 3.10.6
+Command line parameters: -j 8 -e 2 --no-indels -Z --action=none -a DIAT=ATTCCAGCTCCAATAGCGTA;min_overlap=20 -A DIAT=CTTTRAACRCKCTRATTTYTTCAC;min_overlap=24 -a INSE=RGACGAGAAGACCCTATARA;min_overlap=20 -A INSE=ACGCTGTTATCCCTAARGTA;min_overlap=20 -a FISH=ACACCGCCCGTCACTCT;min_overlap=17 -A FISH=CTTCCGGTACACTTACCATG;min_overlap=20 -o /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2/1_TaxaDemultiplexing/RH24EAUFIL-PAP2-R2S3/{name1}_{name2}_R1.fastq.gz -p /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2/1_TaxaDemultiplexing/RH24EAUFIL-PAP2-R2S3/{name1}_{name2}_R2.fastq.gz /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Data/Raw_Data/RH24EAUFIL-PAP2-R2S3_S209_L001_R1_001.fastq.gz /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Data/Raw_Data/RH24EAUFIL-PAP2-R2S3_S209_L001_R2_001.fastq.gz
+Processing reads on 8 cores in paired-end mode ...
+Finished in 2.19 s (15 µs/read; 4.00 M reads/minute).
+
+=== Summary ===
+
+Total read pairs processed:            145,999
+  Read 1 with adapter:                 139,536 (95.6%)
+  Read 2 with adapter:                 138,259 (94.7%)
+Pairs written (passing filters):       145,999 (100.0%)
+
+Total basepairs processed:    51,099,650 bp
+  Read 1:    25,549,825 bp
+  Read 2:    25,549,825 bp
+Total written (filtered):     51,099,650 bp (100.0%)
+  Read 1:    25,549,825 bp
+  Read 2:    25,549,825 bp
+
+=== First read: Adapter DIAT ===
+
+Sequence: ATTCCAGCTCCAATAGCGTA; Type: regular 3'; Length: 20; Trimmed: 58034 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.2%
+  C: 99.6%
+  G: 0.0%
+  T: 0.1%
+  none/other: 0.0%
+WARNING:
+    The adapter is preceded by 'C' extremely often.
+    The provided adapter sequence could be incomplete at its 5' end.
+    Ignore this warning when trimming primers.
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+153	1	0.0	2	1
+157	1	0.0	2	1
+159	1	0.0	2	1
+163	1	0.0	2	1
+166	74	0.0	2	52 6 16
+167	57068	0.0	2	56332 699 37
+168	734	0.0	2	600 86 48
+169	122	0.0	2	113 7 2
+170	15	0.0	2	12 1 2
+171	8	0.0	2	3 4 1
+172	4	0.0	2	3 1
+173	4	0.0	2	2 2
+174	1	0.0	2	0 0 1
+
+
+=== First read: Adapter INSE ===
+
+Sequence: RGACGAGAAGACCCTATARA; Type: regular 3'; Length: 20; Trimmed: 21426 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.1%
+  C: 70.4%
+  G: 0.1%
+  T: 29.3%
+  none/other: 0.0%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+126	1	0.0	2	1
+161	1	0.0	2	1
+162	2	0.0	2	1 1
+164	2	0.0	2	1 1
+165	4	0.0	2	4
+166	61	0.0	2	51 10
+167	21029	0.0	2	20711 312 6
+168	300	0.0	2	269 20 11
+169	15	0.0	2	15
+170	7	0.0	2	7
+172	2	0.0	2	2
+174	1	0.0	2	1
+175	1	0.0	2	0 1
+
+
+=== First read: Adapter FISH ===
+
+Sequence: ACACCGCCCGTCACTCT; Type: regular 3'; Length: 17; Trimmed: 60076 times
+
+Minimum overlap: 17
+No. of allowed errors:
+1-7 bp: 0; 8-16 bp: 1; 17 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.2%
+  C: 88.3%
+  G: 0.0%
+  T: 11.5%
+  none/other: 0.0%
+WARNING:
+    The adapter is preceded by 'C' extremely often.
+    The provided adapter sequence could be incomplete at its 5' end.
+    Ignore this warning when trimming primers.
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+119	1	0.0	2	1
+124	1	0.0	2	1
+127	1	0.0	2	1
+141	1	0.0	2	1
+156	1	0.0	2	1
+157	1	0.0	2	1
+161	1	0.0	2	1
+162	1	0.0	2	1
+163	1	0.0	2	1
+164	4	0.0	2	4
+165	11	0.0	2	10 1
+166	85	0.0	2	71 11 3
+167	59166	0.0	2	58235 908 23
+168	726	0.0	2	683 29 14
+169	49	0.0	2	43 4 2
+170	10	0.0	2	9 1
+171	5	0.0	2	4 1
+172	4	0.0	2	4
+173	1	0.0	2	1
+174	5	0.0	2	3 1 1
+175	1	0.0	2	0 1
+
+
+=== Second read: Adapter DIAT ===
+
+Sequence: CTTTRAACRCKCTRATTTYTTCAC; Type: regular 3'; Length: 24; Trimmed: 57549 times
+
+Minimum overlap: 24
+No. of allowed errors:
+1-11 bp: 0; 12-23 bp: 1; 24 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.3%
+  C: 99.5%
+  G: 0.0%
+  T: 0.2%
+  none/other: 0.0%
+WARNING:
+    The adapter is preceded by 'C' extremely often.
+    The provided adapter sequence could be incomplete at its 5' end.
+    Ignore this warning when trimming primers.
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+128	2	0.0	2	0 1 1
+133	1	0.0	2	0 0 1
+158	1	0.0	2	1
+164	1	0.0	2	1
+165	2	0.0	2	2
+166	77	0.0	2	43 12 22
+167	56504	0.0	2	55694 723 87
+168	766	0.0	2	578 143 45
+169	165	0.0	2	142 17 6
+170	15	0.0	2	8 7
+171	11	0.0	2	4 5 2
+172	3	0.0	2	1 2
+175	1	0.0	2	1
+
+
+=== Second read: Adapter INSE ===
+
+Sequence: ACGCTGTTATCCCTAARGTA; Type: regular 3'; Length: 20; Trimmed: 21271 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.1%
+  C: 70.6%
+  G: 0.1%
+  T: 29.2%
+  none/other: 0.0%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+149	1	0.0	2	1
+155	1	0.0	2	1
+158	1	0.0	2	1
+161	1	0.0	2	0 1
+165	2	0.0	2	1 1
+166	41	0.0	2	35 4 2
+167	20931	0.0	2	19212 1666 53
+168	267	0.0	2	251 9 7
+169	12	0.0	2	9 1 2
+170	5	0.0	2	4 1
+171	4	0.0	2	2 2
+172	4	0.0	2	4
+173	1	0.0	2	1
+
+
+=== Second read: Adapter FISH ===
+
+Sequence: CTTCCGGTACACTTACCATG; Type: regular 3'; Length: 20; Trimmed: 59439 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.1%
+  C: 21.7%
+  G: 0.0%
+  T: 78.3%
+  none/other: 0.0%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+119	1	0.0	2	0 1
+132	1	0.0	2	1
+138	1	0.0	2	1
+142	1	0.0	2	1
+145	2	0.0	2	0 0 2
+154	1	0.0	2	1
+158	1	0.0	2	1
+163	1	0.0	2	1
+164	1	0.0	2	1
+165	3	0.0	2	3
+166	171	0.0	2	138 12 21
+167	58664	0.0	2	57621 960 83
+168	542	0.0	2	383 95 64
+169	23	0.0	2	18 3 2
+170	14	0.0	2	9 3 2
+171	7	0.0	2	5 1 1
+172	2	0.0	2	1 1
+174	2	0.0	2	2
+175	1	0.0	2	1
+
+
+WARNING:
+    One or more of your adapter sequences may be incomplete.
+    Please see the detailed output above.

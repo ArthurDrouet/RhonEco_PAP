@@ -1,0 +1,2031 @@
+- [STEP 2] : Paths and working directory -
+Data selectionnee : /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Data/Raw_Data
+Chemin d'ecriture : /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2
+- [STEP 3] : Environment, primers and parameters -
+Threads : 8
+Maximum primer errors : 2
+Taxa : DIAT INSE FISH
+Nombre de fichiers R1 : 235
+- [STEP 4] : Taxonomic demultiplexing -
+------------------------------------------
+Sample : DB23-VIC-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s13-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-RIQ-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s18-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VNN-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PEC-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-GRVO-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-RIQ-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP1-R1S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-PER-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s08-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R2S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24EAUFIL-PAP1-R1S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-GMR-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VIC-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24BLC4-PCR
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-ExtCtl-s20-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP1-R2S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-VIE-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-SRV-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ROM-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP2-R1S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-ExtCtl-s07-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R1S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDEXC-PAP2-R1S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDEXC-PAP2-R1S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-VIE-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP1-R2S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-COR-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-MON-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BEC-s01bis-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VNN-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s22-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-MON-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-COR-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-SRV-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BEC-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP1-R2S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-BOU-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-LIN-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-MAG-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ROM-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-Ctl-S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-BIS-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s09-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BAR-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-COR-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PcrCtl-05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BEC-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-FRM-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BAR-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BAR-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-SRV-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PcrCtl-03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-MAG-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP2-R2S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-GRVO-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-COR-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s19-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ROM-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-MON-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BOU-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-Ctl-S0
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-SRV-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-FRM-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VIE-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP2-R2S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-COR-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP1-R2S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-BEC-s05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s23-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-S17-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-NAT-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PEC-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP2-R2S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDEXC-Ext-T2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-VIE-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VIC-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R2S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R1S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24EAUFIL-PAP1-R2S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-ExtCtl-s04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-Ext-T1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : PosCtl-01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PcrCtl-01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP2-R1S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-NAT-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-SRV-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-LIN-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R1S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-PcrCtl-11-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-RIQ-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VNN-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP1-R1S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-NAT-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PETGA-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP1-R2S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-GRVO-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-LIN-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VIE-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-RIQ-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-Ctl-S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDLTS-Ext-T1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24EAUFIL-PAP1-R2S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-GEL-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : PosCtl-03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PER-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-LIN-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP1-R2S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-ROM-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BIS-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R1S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-NAT-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VNN-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s21-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP1-R2S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-BOU-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP2-R1S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-ExtCtl-s16-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP2-R2S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-NAT-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP1-R2S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-PEC-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s10-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BIS-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-GMR-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s14-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s11-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-FRM-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : PosCtl-02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-Ext-T4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-GMR-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s24-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-Ctl-S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDLTS-PAP1-R1S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-PER-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : PosCtl-04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-LIN-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP2-R1S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-PcrCtl-07-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R2S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-FRM-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PETGA-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VIC-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PER-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R2S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-BIS-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-MAG-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-GMR-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BAR-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PETGA-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BAR-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BEC-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-SRV-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP1-R1S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDLTS-PAP1-R1S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-GEL-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP1-R1S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-BEC-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BOU-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VNN-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PER-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-MON-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BAR-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PETGA-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PEC-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PcrCtl-12-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-GRVO-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VIC-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PER-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP1-R1S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-BOU-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PETGA-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-Ext-T1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDLTS-PAP2-R1S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-GEL-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ROM-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-GRVO-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-Ext-T2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-PEC-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-GEL-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BEC-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BIS-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ROM-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP1-R2S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-GMR-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-ExtCtl-s15-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24BLC2-PCR
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDEXC-PAP1-R1S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R2S0
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDEXC-PAP2-R2S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDEXC-PAP1-R1S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-MON-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-GRVO-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-GEL-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-MAG-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PEC-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP1-R1S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24SEDEXC-PAP2-R2S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-GEL-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-BIS-S04-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-MON-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VIE-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-COR-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24BLC1-PCR
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-ExtCtl-s12-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-GMR-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-RIQ-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-LIN-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP1-R2S3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-NAT-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-VNN-S05-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24BLC3-PCR
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24EAUFIL-Ext-T3
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : RH24EAUFIL-PAP1-R1S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-PcrCtl-02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP1-R2S0
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-PcrCtl-10-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDEXC-PAP2-R2S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-FRM-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PcrCtl-06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-PAP2-R1S0
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-PcrCtl-08-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP2-R1S2
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-RIQ-S02-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : DB23-PETGA-s01-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24EAUFIL-Ctl-S1
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-BOU-S06-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+------------------------------------------
+Sample : RH24SEDLTS-PAP2-R2S4
+Type : MultiTaxa
+Demultiplexing DIAT / INSE / FISH
+------------------------------------------
+Sample : DB23-VIC-S03-Diat
+Type : MonoTaxa - DIAT
+Demultiplexing non necessaire
+- [STEP 5] : Tag extraction -
+------------------------------------------
+Tag extraction : DB23-BAR-s01-Diat
+Extraction : DB23-BAR-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BAR-S02-Diat
+Extraction : DB23-BAR-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BAR-S03-Diat
+Extraction : DB23-BAR-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BAR-S04-Diat
+Extraction : DB23-BAR-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BAR-S05-Diat
+Extraction : DB23-BAR-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BAR-S06-Diat
+Extraction : DB23-BAR-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BEC-s01bis-Diat
+Extraction : DB23-BEC-s01bis-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BEC-s01-Diat
+Extraction : DB23-BEC-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BEC-S02-Diat
+Extraction : DB23-BEC-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BEC-S03-Diat
+Extraction : DB23-BEC-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BEC-S04-Diat
+Extraction : DB23-BEC-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BEC-s05-Diat
+Extraction : DB23-BEC-s05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BEC-S06-Diat
+Extraction : DB23-BEC-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BIS-s01-Diat
+Extraction : DB23-BIS-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BIS-S02-Diat
+Extraction : DB23-BIS-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BIS-S03-Diat
+Extraction : DB23-BIS-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BIS-S04-Diat
+Extraction : DB23-BIS-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BIS-S05-Diat
+Extraction : DB23-BIS-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BIS-S06-Diat
+Extraction : DB23-BIS-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BOU-s01-Diat
+Extraction : DB23-BOU-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BOU-S02-Diat
+Extraction : DB23-BOU-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BOU-S03-Diat
+Extraction : DB23-BOU-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BOU-S04-Diat
+Extraction : DB23-BOU-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BOU-S05-Diat
+Extraction : DB23-BOU-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-BOU-S06-Diat
+Extraction : DB23-BOU-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-COR-s01-Diat
+Extraction : DB23-COR-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-COR-S02-Diat
+Extraction : DB23-COR-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-COR-S03-Diat
+Extraction : DB23-COR-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-COR-S04-Diat
+Extraction : DB23-COR-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-COR-S05-Diat
+Extraction : DB23-COR-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-COR-S06-Diat
+Extraction : DB23-COR-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s01-Diat
+Extraction : DB23-ExtCtl-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s02-Diat
+Extraction : DB23-ExtCtl-s02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s03-Diat
+Extraction : DB23-ExtCtl-s03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s04-Diat
+Extraction : DB23-ExtCtl-s04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s05-Diat
+Extraction : DB23-ExtCtl-s05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s06-Diat
+Extraction : DB23-ExtCtl-s06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s07-Diat
+Extraction : DB23-ExtCtl-s07-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s08-Diat
+Extraction : DB23-ExtCtl-s08-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s09-Diat
+Extraction : DB23-ExtCtl-s09-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s10-Diat
+Extraction : DB23-ExtCtl-s10-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s11-Diat
+Extraction : DB23-ExtCtl-s11-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s12-Diat
+Extraction : DB23-ExtCtl-s12-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s13-Diat
+Extraction : DB23-ExtCtl-s13-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s14-Diat
+Extraction : DB23-ExtCtl-s14-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s15-Diat
+Extraction : DB23-ExtCtl-s15-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s16-Diat
+Extraction : DB23-ExtCtl-s16-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-S17-Diat
+Extraction : DB23-ExtCtl-S17-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s18-Diat
+Extraction : DB23-ExtCtl-s18-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s19-Diat
+Extraction : DB23-ExtCtl-s19-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s20-Diat
+Extraction : DB23-ExtCtl-s20-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s21-Diat
+Extraction : DB23-ExtCtl-s21-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s22-Diat
+Extraction : DB23-ExtCtl-s22-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s23-Diat
+Extraction : DB23-ExtCtl-s23-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ExtCtl-s24-Diat
+Extraction : DB23-ExtCtl-s24-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-FRM-S02-Diat
+Extraction : DB23-FRM-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-FRM-S03-Diat
+Extraction : DB23-FRM-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-FRM-S04-Diat
+Extraction : DB23-FRM-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-FRM-S05-Diat
+Extraction : DB23-FRM-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-FRM-S06-Diat
+Extraction : DB23-FRM-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GEL-s01-Diat
+Extraction : DB23-GEL-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GEL-S02-Diat
+Extraction : DB23-GEL-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GEL-S03-Diat
+Extraction : DB23-GEL-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GEL-S04-Diat
+Extraction : DB23-GEL-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GEL-S05-Diat
+Extraction : DB23-GEL-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GEL-S06-Diat
+Extraction : DB23-GEL-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GMR-s01-Diat
+Extraction : DB23-GMR-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GMR-S02-Diat
+Extraction : DB23-GMR-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GMR-S03-Diat
+Extraction : DB23-GMR-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GMR-S04-Diat
+Extraction : DB23-GMR-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GMR-S05-Diat
+Extraction : DB23-GMR-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GMR-S06-Diat
+Extraction : DB23-GMR-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GRVO-s01-Diat
+Extraction : DB23-GRVO-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GRVO-S02-Diat
+Extraction : DB23-GRVO-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GRVO-S03-Diat
+Extraction : DB23-GRVO-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GRVO-S04-Diat
+Extraction : DB23-GRVO-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GRVO-S05-Diat
+Extraction : DB23-GRVO-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-GRVO-S06-Diat
+Extraction : DB23-GRVO-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-LIN-s01-Diat
+Extraction : DB23-LIN-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-LIN-S02-Diat
+Extraction : DB23-LIN-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-LIN-S03-Diat
+Extraction : DB23-LIN-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-LIN-S04-Diat
+Extraction : DB23-LIN-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-LIN-S05-Diat
+Extraction : DB23-LIN-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-LIN-S06-Diat
+Extraction : DB23-LIN-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MAG-s01-Diat
+Extraction : DB23-MAG-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MAG-S02-Diat
+Extraction : DB23-MAG-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MAG-S03-Diat
+Extraction : DB23-MAG-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MAG-S04-Diat
+Extraction : DB23-MAG-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MON-s01-Diat
+Extraction : DB23-MON-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MON-S02-Diat
+Extraction : DB23-MON-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MON-S03-Diat
+Extraction : DB23-MON-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MON-S04-Diat
+Extraction : DB23-MON-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MON-S05-Diat
+Extraction : DB23-MON-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-MON-S06-Diat
+Extraction : DB23-MON-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-NAT-s01-Diat
+Extraction : DB23-NAT-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-NAT-S02-Diat
+Extraction : DB23-NAT-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-NAT-S03-Diat
+Extraction : DB23-NAT-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-NAT-S04-Diat
+Extraction : DB23-NAT-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-NAT-S05-Diat
+Extraction : DB23-NAT-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-NAT-S06-Diat
+Extraction : DB23-NAT-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-01-Diat
+Extraction : DB23-PcrCtl-01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-02-Diat
+Extraction : DB23-PcrCtl-02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-03-Diat
+Extraction : DB23-PcrCtl-03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-05-Diat
+Extraction : DB23-PcrCtl-05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-06-Diat
+Extraction : DB23-PcrCtl-06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-07-Diat
+Extraction : DB23-PcrCtl-07-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-08-Diat
+Extraction : DB23-PcrCtl-08-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-10-Diat
+Extraction : DB23-PcrCtl-10-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-11-Diat
+Extraction : DB23-PcrCtl-11-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PcrCtl-12-Diat
+Extraction : DB23-PcrCtl-12-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PEC-s01-Diat
+Extraction : DB23-PEC-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PEC-S02-Diat
+Extraction : DB23-PEC-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PEC-S03-Diat
+Extraction : DB23-PEC-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PEC-S04-Diat
+Extraction : DB23-PEC-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PEC-S05-Diat
+Extraction : DB23-PEC-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PEC-S06-Diat
+Extraction : DB23-PEC-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PER-s01-Diat
+Extraction : DB23-PER-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PER-S02-Diat
+Extraction : DB23-PER-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PER-S03-Diat
+Extraction : DB23-PER-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PER-S04-Diat
+Extraction : DB23-PER-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PER-S05-Diat
+Extraction : DB23-PER-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PER-S06-Diat
+Extraction : DB23-PER-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PETGA-s01-Diat
+Extraction : DB23-PETGA-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PETGA-S02-Diat
+Extraction : DB23-PETGA-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PETGA-S03-Diat
+Extraction : DB23-PETGA-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PETGA-S04-Diat
+Extraction : DB23-PETGA-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PETGA-S05-Diat
+Extraction : DB23-PETGA-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-PETGA-S06-Diat
+Extraction : DB23-PETGA-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-RIQ-s01-Diat
+Extraction : DB23-RIQ-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-RIQ-S02-Diat
+Extraction : DB23-RIQ-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-RIQ-S03-Diat
+Extraction : DB23-RIQ-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-RIQ-S04-Diat
+Extraction : DB23-RIQ-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-RIQ-S05-Diat
+Extraction : DB23-RIQ-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-RIQ-S06-Diat
+Extraction : DB23-RIQ-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ROM-s01-Diat
+Extraction : DB23-ROM-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ROM-S02-Diat
+Extraction : DB23-ROM-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ROM-S03-Diat
+Extraction : DB23-ROM-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ROM-S04-Diat
+Extraction : DB23-ROM-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ROM-S05-Diat
+Extraction : DB23-ROM-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-ROM-S06-Diat
+Extraction : DB23-ROM-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-SRV-s01-Diat
+Extraction : DB23-SRV-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-SRV-S02-Diat
+Extraction : DB23-SRV-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-SRV-S03-Diat
+Extraction : DB23-SRV-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-SRV-S04-Diat
+Extraction : DB23-SRV-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-SRV-S05-Diat
+Extraction : DB23-SRV-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-SRV-S06-Diat
+Extraction : DB23-SRV-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIC-s01-Diat
+Extraction : DB23-VIC-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIC-S02-Diat
+Extraction : DB23-VIC-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIC-S03-Diat
+Extraction : DB23-VIC-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIC-S04-Diat
+Extraction : DB23-VIC-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIC-S05-Diat
+Extraction : DB23-VIC-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIC-S06-Diat
+Extraction : DB23-VIC-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIE-s01-Diat
+Extraction : DB23-VIE-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIE-S02-Diat
+Extraction : DB23-VIE-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIE-S03-Diat
+Extraction : DB23-VIE-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIE-S04-Diat
+Extraction : DB23-VIE-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIE-S05-Diat
+Extraction : DB23-VIE-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VIE-S06-Diat
+Extraction : DB23-VIE-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VNN-s01-Diat
+Extraction : DB23-VNN-s01-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VNN-S02-Diat
+Extraction : DB23-VNN-S02-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VNN-S03-Diat
+Extraction : DB23-VNN-S03-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VNN-S04-Diat
+Extraction : DB23-VNN-S04-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VNN-S05-Diat
+Extraction : DB23-VNN-S05-Diat - DIAT
+------------------------------------------
+Tag extraction : DB23-VNN-S06-Diat
+Extraction : DB23-VNN-S06-Diat - DIAT
+------------------------------------------
+Tag extraction : PosCtl-01-Diat
+Extraction : PosCtl-01-Diat - DIAT
+------------------------------------------
+Tag extraction : PosCtl-02-Diat
+Extraction : PosCtl-02-Diat - DIAT
+------------------------------------------
+Tag extraction : PosCtl-03-Diat
+Extraction : PosCtl-03-Diat - DIAT
+------------------------------------------
+Tag extraction : PosCtl-04-Diat
+Extraction : PosCtl-04-Diat - DIAT
+------------------------------------------
+Tag extraction : RH24BLC1-PCR
+Extraction : RH24BLC1-PCR - DIAT
+Extraction : RH24BLC1-PCR - INSE
+Extraction : RH24BLC1-PCR - FISH
+------------------------------------------
+Tag extraction : RH24BLC2-PCR
+Extraction : RH24BLC2-PCR - DIAT
+Extraction : RH24BLC2-PCR - INSE
+Extraction : RH24BLC2-PCR - FISH
+------------------------------------------
+Tag extraction : RH24BLC3-PCR
+Extraction : RH24BLC3-PCR - DIAT
+Extraction : RH24BLC3-PCR - INSE
+Extraction : RH24BLC3-PCR - FISH
+------------------------------------------
+Tag extraction : RH24BLC4-PCR
+Extraction : RH24BLC4-PCR - DIAT
+Extraction : RH24BLC4-PCR - INSE
+Extraction : RH24BLC4-PCR - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-Ctl-S0
+Extraction : RH24EAUFIL-Ctl-S0 - DIAT
+Extraction : RH24EAUFIL-Ctl-S0 - INSE
+Extraction : RH24EAUFIL-Ctl-S0 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-Ctl-S1
+Extraction : RH24EAUFIL-Ctl-S1 - DIAT
+Extraction : RH24EAUFIL-Ctl-S1 - INSE
+Extraction : RH24EAUFIL-Ctl-S1 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-Ctl-S2
+Extraction : RH24EAUFIL-Ctl-S2 - DIAT
+Extraction : RH24EAUFIL-Ctl-S2 - INSE
+Extraction : RH24EAUFIL-Ctl-S2 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-Ctl-S3
+Extraction : RH24EAUFIL-Ctl-S3 - DIAT
+Extraction : RH24EAUFIL-Ctl-S3 - INSE
+Extraction : RH24EAUFIL-Ctl-S3 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-Ctl-S4
+Extraction : RH24EAUFIL-Ctl-S4 - DIAT
+Extraction : RH24EAUFIL-Ctl-S4 - INSE
+Extraction : RH24EAUFIL-Ctl-S4 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-Ext-T1
+Extraction : RH24EAUFIL-Ext-T1 - DIAT
+Extraction : RH24EAUFIL-Ext-T1 - INSE
+Extraction : RH24EAUFIL-Ext-T1 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-Ext-T2
+Extraction : RH24EAUFIL-Ext-T2 - DIAT
+Extraction : RH24EAUFIL-Ext-T2 - INSE
+Extraction : RH24EAUFIL-Ext-T2 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-Ext-T3
+Extraction : RH24EAUFIL-Ext-T3 - DIAT
+Extraction : RH24EAUFIL-Ext-T3 - INSE
+Extraction : RH24EAUFIL-Ext-T3 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-Ext-T4
+Extraction : RH24EAUFIL-Ext-T4 - DIAT
+Extraction : RH24EAUFIL-Ext-T4 - INSE
+Extraction : RH24EAUFIL-Ext-T4 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP1-R1S1
+Extraction : RH24EAUFIL-PAP1-R1S1 - DIAT
+Extraction : RH24EAUFIL-PAP1-R1S1 - INSE
+Extraction : RH24EAUFIL-PAP1-R1S1 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP1-R1S2
+Extraction : RH24EAUFIL-PAP1-R1S2 - DIAT
+Extraction : RH24EAUFIL-PAP1-R1S2 - INSE
+Extraction : RH24EAUFIL-PAP1-R1S2 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP1-R1S3
+Extraction : RH24EAUFIL-PAP1-R1S3 - DIAT
+Extraction : RH24EAUFIL-PAP1-R1S3 - INSE
+Extraction : RH24EAUFIL-PAP1-R1S3 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP1-R1S4
+Extraction : RH24EAUFIL-PAP1-R1S4 - DIAT
+Extraction : RH24EAUFIL-PAP1-R1S4 - INSE
+Extraction : RH24EAUFIL-PAP1-R1S4 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP1-R2S0
+Extraction : RH24EAUFIL-PAP1-R2S0 - DIAT
+Extraction : RH24EAUFIL-PAP1-R2S0 - INSE
+Extraction : RH24EAUFIL-PAP1-R2S0 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP1-R2S1
+Extraction : RH24EAUFIL-PAP1-R2S1 - DIAT
+Extraction : RH24EAUFIL-PAP1-R2S1 - INSE
+Extraction : RH24EAUFIL-PAP1-R2S1 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP1-R2S2
+Extraction : RH24EAUFIL-PAP1-R2S2 - DIAT
+Extraction : RH24EAUFIL-PAP1-R2S2 - INSE
+Extraction : RH24EAUFIL-PAP1-R2S2 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP1-R2S3
+Extraction : RH24EAUFIL-PAP1-R2S3 - DIAT
+Extraction : RH24EAUFIL-PAP1-R2S3 - INSE
+Extraction : RH24EAUFIL-PAP1-R2S3 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP1-R2S4
+Extraction : RH24EAUFIL-PAP1-R2S4 - DIAT
+Extraction : RH24EAUFIL-PAP1-R2S4 - INSE
+Extraction : RH24EAUFIL-PAP1-R2S4 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R1S0
+Extraction : RH24EAUFIL-PAP2-R1S0 - DIAT
+Extraction : RH24EAUFIL-PAP2-R1S0 - INSE
+Extraction : RH24EAUFIL-PAP2-R1S0 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R1S1
+Extraction : RH24EAUFIL-PAP2-R1S1 - DIAT
+Extraction : RH24EAUFIL-PAP2-R1S1 - INSE
+Extraction : RH24EAUFIL-PAP2-R1S1 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R1S2
+Extraction : RH24EAUFIL-PAP2-R1S2 - DIAT
+Extraction : RH24EAUFIL-PAP2-R1S2 - INSE
+Extraction : RH24EAUFIL-PAP2-R1S2 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R1S3
+Extraction : RH24EAUFIL-PAP2-R1S3 - DIAT
+Extraction : RH24EAUFIL-PAP2-R1S3 - INSE
+Extraction : RH24EAUFIL-PAP2-R1S3 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R1S4
+Extraction : RH24EAUFIL-PAP2-R1S4 - DIAT
+Extraction : RH24EAUFIL-PAP2-R1S4 - INSE
+Extraction : RH24EAUFIL-PAP2-R1S4 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R2S0
+Extraction : RH24EAUFIL-PAP2-R2S0 - DIAT
+Extraction : RH24EAUFIL-PAP2-R2S0 - INSE
+Extraction : RH24EAUFIL-PAP2-R2S0 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R2S1
+Extraction : RH24EAUFIL-PAP2-R2S1 - DIAT
+Extraction : RH24EAUFIL-PAP2-R2S1 - INSE
+Extraction : RH24EAUFIL-PAP2-R2S1 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R2S2
+Extraction : RH24EAUFIL-PAP2-R2S2 - DIAT
+Extraction : RH24EAUFIL-PAP2-R2S2 - INSE
+Extraction : RH24EAUFIL-PAP2-R2S2 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R2S3
+Extraction : RH24EAUFIL-PAP2-R2S3 - DIAT
+Extraction : RH24EAUFIL-PAP2-R2S3 - INSE
+Extraction : RH24EAUFIL-PAP2-R2S3 - FISH
+------------------------------------------
+Tag extraction : RH24EAUFIL-PAP2-R2S4
+Extraction : RH24EAUFIL-PAP2-R2S4 - DIAT
+Extraction : RH24EAUFIL-PAP2-R2S4 - INSE
+Extraction : RH24EAUFIL-PAP2-R2S4 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-Ext-T1
+Extraction : RH24SEDEXC-Ext-T1 - DIAT
+Extraction : RH24SEDEXC-Ext-T1 - INSE
+Extraction : RH24SEDEXC-Ext-T1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-Ext-T2
+Extraction : RH24SEDEXC-Ext-T2 - DIAT
+Extraction : RH24SEDEXC-Ext-T2 - INSE
+Extraction : RH24SEDEXC-Ext-T2 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP1-R1S1
+Extraction : RH24SEDEXC-PAP1-R1S1 - DIAT
+Extraction : RH24SEDEXC-PAP1-R1S1 - INSE
+Extraction : RH24SEDEXC-PAP1-R1S1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP1-R1S2
+Extraction : RH24SEDEXC-PAP1-R1S2 - DIAT
+Extraction : RH24SEDEXC-PAP1-R1S2 - INSE
+Extraction : RH24SEDEXC-PAP1-R1S2 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP1-R1S3
+Extraction : RH24SEDEXC-PAP1-R1S3 - DIAT
+Extraction : RH24SEDEXC-PAP1-R1S3 - INSE
+Extraction : RH24SEDEXC-PAP1-R1S3 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP1-R1S4
+Extraction : RH24SEDEXC-PAP1-R1S4 - DIAT
+Extraction : RH24SEDEXC-PAP1-R1S4 - INSE
+Extraction : RH24SEDEXC-PAP1-R1S4 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP1-R2S1
+Extraction : RH24SEDEXC-PAP1-R2S1 - DIAT
+Extraction : RH24SEDEXC-PAP1-R2S1 - INSE
+Extraction : RH24SEDEXC-PAP1-R2S1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP1-R2S2
+Extraction : RH24SEDEXC-PAP1-R2S2 - DIAT
+Extraction : RH24SEDEXC-PAP1-R2S2 - INSE
+Extraction : RH24SEDEXC-PAP1-R2S2 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP1-R2S3
+Extraction : RH24SEDEXC-PAP1-R2S3 - DIAT
+Extraction : RH24SEDEXC-PAP1-R2S3 - INSE
+Extraction : RH24SEDEXC-PAP1-R2S3 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP1-R2S4
+Extraction : RH24SEDEXC-PAP1-R2S4 - DIAT
+Extraction : RH24SEDEXC-PAP1-R2S4 - INSE
+Extraction : RH24SEDEXC-PAP1-R2S4 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP2-R1S1
+Extraction : RH24SEDEXC-PAP2-R1S1 - DIAT
+Extraction : RH24SEDEXC-PAP2-R1S1 - INSE
+Extraction : RH24SEDEXC-PAP2-R1S1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP2-R1S2
+Extraction : RH24SEDEXC-PAP2-R1S2 - DIAT
+Extraction : RH24SEDEXC-PAP2-R1S2 - INSE
+Extraction : RH24SEDEXC-PAP2-R1S2 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP2-R1S3
+Extraction : RH24SEDEXC-PAP2-R1S3 - DIAT
+Extraction : RH24SEDEXC-PAP2-R1S3 - INSE
+Extraction : RH24SEDEXC-PAP2-R1S3 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP2-R1S4
+Extraction : RH24SEDEXC-PAP2-R1S4 - DIAT
+Extraction : RH24SEDEXC-PAP2-R1S4 - INSE
+Extraction : RH24SEDEXC-PAP2-R1S4 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP2-R2S1
+Extraction : RH24SEDEXC-PAP2-R2S1 - DIAT
+Extraction : RH24SEDEXC-PAP2-R2S1 - INSE
+Extraction : RH24SEDEXC-PAP2-R2S1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP2-R2S2
+Extraction : RH24SEDEXC-PAP2-R2S2 - DIAT
+Extraction : RH24SEDEXC-PAP2-R2S2 - INSE
+Extraction : RH24SEDEXC-PAP2-R2S2 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP2-R2S3
+Extraction : RH24SEDEXC-PAP2-R2S3 - DIAT
+Extraction : RH24SEDEXC-PAP2-R2S3 - INSE
+Extraction : RH24SEDEXC-PAP2-R2S3 - FISH
+------------------------------------------
+Tag extraction : RH24SEDEXC-PAP2-R2S4
+Extraction : RH24SEDEXC-PAP2-R2S4 - DIAT
+Extraction : RH24SEDEXC-PAP2-R2S4 - INSE
+Extraction : RH24SEDEXC-PAP2-R2S4 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-Ext-T1
+Extraction : RH24SEDLTS-Ext-T1 - DIAT
+Extraction : RH24SEDLTS-Ext-T1 - INSE
+Extraction : RH24SEDLTS-Ext-T1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP1-R1S1
+Extraction : RH24SEDLTS-PAP1-R1S1 - DIAT
+Extraction : RH24SEDLTS-PAP1-R1S1 - INSE
+Extraction : RH24SEDLTS-PAP1-R1S1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP1-R1S2
+Extraction : RH24SEDLTS-PAP1-R1S2 - DIAT
+Extraction : RH24SEDLTS-PAP1-R1S2 - INSE
+Extraction : RH24SEDLTS-PAP1-R1S2 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP1-R1S3
+Extraction : RH24SEDLTS-PAP1-R1S3 - DIAT
+Extraction : RH24SEDLTS-PAP1-R1S3 - INSE
+Extraction : RH24SEDLTS-PAP1-R1S3 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP1-R1S4
+Extraction : RH24SEDLTS-PAP1-R1S4 - DIAT
+Extraction : RH24SEDLTS-PAP1-R1S4 - INSE
+Extraction : RH24SEDLTS-PAP1-R1S4 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP1-R2S1
+Extraction : RH24SEDLTS-PAP1-R2S1 - DIAT
+Extraction : RH24SEDLTS-PAP1-R2S1 - INSE
+Extraction : RH24SEDLTS-PAP1-R2S1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP1-R2S2
+Extraction : RH24SEDLTS-PAP1-R2S2 - DIAT
+Extraction : RH24SEDLTS-PAP1-R2S2 - INSE
+Extraction : RH24SEDLTS-PAP1-R2S2 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP1-R2S3
+Extraction : RH24SEDLTS-PAP1-R2S3 - DIAT
+Extraction : RH24SEDLTS-PAP1-R2S3 - INSE
+Extraction : RH24SEDLTS-PAP1-R2S3 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP1-R2S4
+Extraction : RH24SEDLTS-PAP1-R2S4 - DIAT
+Extraction : RH24SEDLTS-PAP1-R2S4 - INSE
+Extraction : RH24SEDLTS-PAP1-R2S4 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP2-R1S1
+Extraction : RH24SEDLTS-PAP2-R1S1 - DIAT
+Extraction : RH24SEDLTS-PAP2-R1S1 - INSE
+Extraction : RH24SEDLTS-PAP2-R1S1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP2-R1S2
+Extraction : RH24SEDLTS-PAP2-R1S2 - DIAT
+Extraction : RH24SEDLTS-PAP2-R1S2 - INSE
+Extraction : RH24SEDLTS-PAP2-R1S2 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP2-R1S3
+Extraction : RH24SEDLTS-PAP2-R1S3 - DIAT
+Extraction : RH24SEDLTS-PAP2-R1S3 - INSE
+Extraction : RH24SEDLTS-PAP2-R1S3 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP2-R1S4
+Extraction : RH24SEDLTS-PAP2-R1S4 - DIAT
+Extraction : RH24SEDLTS-PAP2-R1S4 - INSE
+Extraction : RH24SEDLTS-PAP2-R1S4 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP2-R2S1
+Extraction : RH24SEDLTS-PAP2-R2S1 - DIAT
+Extraction : RH24SEDLTS-PAP2-R2S1 - INSE
+Extraction : RH24SEDLTS-PAP2-R2S1 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP2-R2S2
+Extraction : RH24SEDLTS-PAP2-R2S2 - DIAT
+Extraction : RH24SEDLTS-PAP2-R2S2 - INSE
+Extraction : RH24SEDLTS-PAP2-R2S2 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP2-R2S3
+Extraction : RH24SEDLTS-PAP2-R2S3 - DIAT
+Extraction : RH24SEDLTS-PAP2-R2S3 - INSE
+Extraction : RH24SEDLTS-PAP2-R2S3 - FISH
+------------------------------------------
+Tag extraction : RH24SEDLTS-PAP2-R2S4
+Extraction : RH24SEDLTS-PAP2-R2S4 - DIAT
+Extraction : RH24SEDLTS-PAP2-R2S4 - INSE
+Extraction : RH24SEDLTS-PAP2-R2S4 - FISH
+- [STEP 6] : Tag frequencies -
+Counting tags : DB23-BAR-S02-Diat
+Counting tags : DB23-BAR-S03-Diat
+Counting tags : DB23-BAR-S04-Diat
+Counting tags : DB23-BAR-S05-Diat
+Counting tags : DB23-BAR-S06-Diat
+Counting tags : DB23-BAR-s01-Diat
+Counting tags : DB23-BEC-S02-Diat
+Counting tags : DB23-BEC-S03-Diat
+Counting tags : DB23-BEC-S04-Diat
+Counting tags : DB23-BEC-S06-Diat
+Counting tags : DB23-BEC-s01-Diat
+Counting tags : DB23-BEC-s01bis-Diat
+Counting tags : DB23-BEC-s05-Diat
+Counting tags : DB23-BIS-S02-Diat
+Counting tags : DB23-BIS-S03-Diat
+Counting tags : DB23-BIS-S04-Diat
+Counting tags : DB23-BIS-S05-Diat
+Counting tags : DB23-BIS-S06-Diat
+Counting tags : DB23-BIS-s01-Diat
+Counting tags : DB23-BOU-S02-Diat
+Counting tags : DB23-BOU-S03-Diat
+Counting tags : DB23-BOU-S04-Diat
+Counting tags : DB23-BOU-S05-Diat
+Counting tags : DB23-BOU-S06-Diat
+Counting tags : DB23-BOU-s01-Diat
+Counting tags : DB23-COR-S02-Diat
+Counting tags : DB23-COR-S03-Diat
+Counting tags : DB23-COR-S04-Diat
+Counting tags : DB23-COR-S05-Diat
+Counting tags : DB23-COR-S06-Diat
+Counting tags : DB23-COR-s01-Diat
+Counting tags : DB23-ExtCtl-S17-Diat
+Counting tags : DB23-ExtCtl-s01-Diat
+Counting tags : DB23-ExtCtl-s02-Diat
+Counting tags : DB23-ExtCtl-s03-Diat
+Counting tags : DB23-ExtCtl-s04-Diat
+Counting tags : DB23-ExtCtl-s05-Diat
+Counting tags : DB23-ExtCtl-s06-Diat
+Counting tags : DB23-ExtCtl-s07-Diat
+Counting tags : DB23-ExtCtl-s08-Diat
+Counting tags : DB23-ExtCtl-s09-Diat
+Counting tags : DB23-ExtCtl-s10-Diat
+Counting tags : DB23-ExtCtl-s11-Diat
+Counting tags : DB23-ExtCtl-s12-Diat
+Counting tags : DB23-ExtCtl-s13-Diat
+Counting tags : DB23-ExtCtl-s14-Diat
+Counting tags : DB23-ExtCtl-s15-Diat
+Counting tags : DB23-ExtCtl-s16-Diat
+Counting tags : DB23-ExtCtl-s18-Diat
+Counting tags : DB23-ExtCtl-s19-Diat
+Counting tags : DB23-ExtCtl-s20-Diat
+Counting tags : DB23-ExtCtl-s21-Diat
+Counting tags : DB23-ExtCtl-s22-Diat
+Counting tags : DB23-ExtCtl-s23-Diat
+Counting tags : DB23-ExtCtl-s24-Diat
+Counting tags : DB23-FRM-S02-Diat
+Counting tags : DB23-FRM-S03-Diat
+Counting tags : DB23-FRM-S04-Diat
+Counting tags : DB23-FRM-S05-Diat
+Counting tags : DB23-FRM-S06-Diat
+Counting tags : DB23-GEL-S02-Diat
+Counting tags : DB23-GEL-S03-Diat
+Counting tags : DB23-GEL-S04-Diat
+Counting tags : DB23-GEL-S05-Diat
+Counting tags : DB23-GEL-S06-Diat
+Counting tags : DB23-GEL-s01-Diat
+Counting tags : DB23-GMR-S02-Diat
+Counting tags : DB23-GMR-S03-Diat
+Counting tags : DB23-GMR-S04-Diat
+Counting tags : DB23-GMR-S05-Diat
+Counting tags : DB23-GMR-S06-Diat
+Counting tags : DB23-GMR-s01-Diat
+Counting tags : DB23-GRVO-S02-Diat
+Counting tags : DB23-GRVO-S03-Diat
+Counting tags : DB23-GRVO-S04-Diat
+Counting tags : DB23-GRVO-S05-Diat
+Counting tags : DB23-GRVO-S06-Diat
+Counting tags : DB23-GRVO-s01-Diat
+Counting tags : DB23-LIN-S02-Diat
+Counting tags : DB23-LIN-S03-Diat
+Counting tags : DB23-LIN-S04-Diat
+Counting tags : DB23-LIN-S05-Diat
+Counting tags : DB23-LIN-S06-Diat
+Counting tags : DB23-LIN-s01-Diat
+Counting tags : DB23-MAG-S02-Diat
+Counting tags : DB23-MAG-S03-Diat
+Counting tags : DB23-MAG-S04-Diat
+Counting tags : DB23-MAG-s01-Diat
+Counting tags : DB23-MON-S02-Diat
+Counting tags : DB23-MON-S03-Diat
+Counting tags : DB23-MON-S04-Diat
+Counting tags : DB23-MON-S05-Diat
+Counting tags : DB23-MON-S06-Diat
+Counting tags : DB23-MON-s01-Diat
+Counting tags : DB23-NAT-S02-Diat
+Counting tags : DB23-NAT-S03-Diat
+Counting tags : DB23-NAT-S04-Diat
+Counting tags : DB23-NAT-S05-Diat
+Counting tags : DB23-NAT-S06-Diat
+Counting tags : DB23-NAT-s01-Diat
+Counting tags : DB23-PEC-S02-Diat
+Counting tags : DB23-PEC-S03-Diat
+Counting tags : DB23-PEC-S04-Diat
+Counting tags : DB23-PEC-S05-Diat
+Counting tags : DB23-PEC-S06-Diat
+Counting tags : DB23-PEC-s01-Diat
+Counting tags : DB23-PER-S02-Diat
+Counting tags : DB23-PER-S03-Diat
+Counting tags : DB23-PER-S04-Diat
+Counting tags : DB23-PER-S05-Diat
+Counting tags : DB23-PER-S06-Diat
+Counting tags : DB23-PER-s01-Diat
+Counting tags : DB23-PETGA-S02-Diat
+Counting tags : DB23-PETGA-S03-Diat
+Counting tags : DB23-PETGA-S04-Diat
+Counting tags : DB23-PETGA-S05-Diat
+Counting tags : DB23-PETGA-S06-Diat
+Counting tags : DB23-PETGA-s01-Diat
+Counting tags : DB23-PcrCtl-01-Diat
+Counting tags : DB23-PcrCtl-02-Diat
+Counting tags : DB23-PcrCtl-03-Diat
+Counting tags : DB23-PcrCtl-05-Diat
+Counting tags : DB23-PcrCtl-06-Diat
+Counting tags : DB23-PcrCtl-07-Diat
+Counting tags : DB23-PcrCtl-08-Diat
+Counting tags : DB23-PcrCtl-10-Diat
+Counting tags : DB23-PcrCtl-11-Diat
+Counting tags : DB23-PcrCtl-12-Diat
+Counting tags : DB23-RIQ-S02-Diat
+Counting tags : DB23-RIQ-S03-Diat
+Counting tags : DB23-RIQ-S04-Diat
+Counting tags : DB23-RIQ-S05-Diat
+Counting tags : DB23-RIQ-S06-Diat
+Counting tags : DB23-RIQ-s01-Diat
+Counting tags : DB23-ROM-S02-Diat
+Counting tags : DB23-ROM-S03-Diat
+Counting tags : DB23-ROM-S04-Diat
+Counting tags : DB23-ROM-S05-Diat
+Counting tags : DB23-ROM-S06-Diat
+Counting tags : DB23-ROM-s01-Diat
+Counting tags : DB23-SRV-S02-Diat
+Counting tags : DB23-SRV-S03-Diat
+Counting tags : DB23-SRV-S04-Diat
+Counting tags : DB23-SRV-S05-Diat
+Counting tags : DB23-SRV-S06-Diat
+Counting tags : DB23-SRV-s01-Diat
+Counting tags : DB23-VIC-S02-Diat
+Counting tags : DB23-VIC-S03-Diat
+Counting tags : DB23-VIC-S04-Diat
+Counting tags : DB23-VIC-S05-Diat
+Counting tags : DB23-VIC-S06-Diat
+Counting tags : DB23-VIC-s01-Diat
+Counting tags : DB23-VIE-S02-Diat
+Counting tags : DB23-VIE-S03-Diat
+Counting tags : DB23-VIE-S04-Diat
+Counting tags : DB23-VIE-S05-Diat
+Counting tags : DB23-VIE-S06-Diat
+Counting tags : DB23-VIE-s01-Diat
+Counting tags : DB23-VNN-S02-Diat
+Counting tags : DB23-VNN-S03-Diat
+Counting tags : DB23-VNN-S04-Diat
+Counting tags : DB23-VNN-S05-Diat
+Counting tags : DB23-VNN-S06-Diat
+Counting tags : DB23-VNN-s01-Diat
+Counting tags : PosCtl-01-Diat
+Counting tags : PosCtl-02-Diat
+Counting tags : PosCtl-03-Diat
+Counting tags : PosCtl-04-Diat
+Counting tags : RH24BLC1-PCR
+Counting tags : RH24BLC2-PCR
+Counting tags : RH24BLC3-PCR
+Counting tags : RH24BLC4-PCR
+Counting tags : RH24EAUFIL-Ctl-S0
+Counting tags : RH24EAUFIL-Ctl-S1
+Counting tags : RH24EAUFIL-Ctl-S2
+Counting tags : RH24EAUFIL-Ctl-S3
+Counting tags : RH24EAUFIL-Ctl-S4
+Counting tags : RH24EAUFIL-Ext-T1
+Counting tags : RH24EAUFIL-Ext-T2
+Counting tags : RH24EAUFIL-Ext-T3
+Counting tags : RH24EAUFIL-Ext-T4
+Counting tags : RH24EAUFIL-PAP1-R1S1
+Counting tags : RH24EAUFIL-PAP1-R1S2
+Counting tags : RH24EAUFIL-PAP1-R1S3
+Counting tags : RH24EAUFIL-PAP1-R1S4
+Counting tags : RH24EAUFIL-PAP1-R2S0
+Counting tags : RH24EAUFIL-PAP1-R2S1
+Counting tags : RH24EAUFIL-PAP1-R2S2
+Counting tags : RH24EAUFIL-PAP1-R2S3
+Counting tags : RH24EAUFIL-PAP1-R2S4
+Counting tags : RH24EAUFIL-PAP2-R1S0
+Counting tags : RH24EAUFIL-PAP2-R1S1
+Counting tags : RH24EAUFIL-PAP2-R1S2
+Counting tags : RH24EAUFIL-PAP2-R1S3
+Counting tags : RH24EAUFIL-PAP2-R1S4
+Counting tags : RH24EAUFIL-PAP2-R2S0
+Counting tags : RH24EAUFIL-PAP2-R2S1
+Counting tags : RH24EAUFIL-PAP2-R2S2
+Counting tags : RH24EAUFIL-PAP2-R2S3
+Counting tags : RH24EAUFIL-PAP2-R2S4
+Counting tags : RH24SEDEXC-Ext-T1
+Counting tags : RH24SEDEXC-Ext-T2
+Counting tags : RH24SEDEXC-PAP1-R1S1
+Counting tags : RH24SEDEXC-PAP1-R1S2
+Counting tags : RH24SEDEXC-PAP1-R1S3
+Counting tags : RH24SEDEXC-PAP1-R1S4
+Counting tags : RH24SEDEXC-PAP1-R2S1
+Counting tags : RH24SEDEXC-PAP1-R2S2
+Counting tags : RH24SEDEXC-PAP1-R2S3
+Counting tags : RH24SEDEXC-PAP1-R2S4
+Counting tags : RH24SEDEXC-PAP2-R1S1
+Counting tags : RH24SEDEXC-PAP2-R1S2
+Counting tags : RH24SEDEXC-PAP2-R1S3
+Counting tags : RH24SEDEXC-PAP2-R1S4
+Counting tags : RH24SEDEXC-PAP2-R2S1
+Counting tags : RH24SEDEXC-PAP2-R2S2
+Counting tags : RH24SEDEXC-PAP2-R2S3
+Counting tags : RH24SEDEXC-PAP2-R2S4
+Counting tags : RH24SEDLTS-Ext-T1
+Counting tags : RH24SEDLTS-PAP1-R1S1
+Counting tags : RH24SEDLTS-PAP1-R1S2
+Counting tags : RH24SEDLTS-PAP1-R1S3
+Counting tags : RH24SEDLTS-PAP1-R1S4
+Counting tags : RH24SEDLTS-PAP1-R2S1
+Counting tags : RH24SEDLTS-PAP1-R2S2
+Counting tags : RH24SEDLTS-PAP1-R2S3
+Counting tags : RH24SEDLTS-PAP1-R2S4
+Counting tags : RH24SEDLTS-PAP2-R1S1
+Counting tags : RH24SEDLTS-PAP2-R1S2
+Counting tags : RH24SEDLTS-PAP2-R1S3
+Counting tags : RH24SEDLTS-PAP2-R1S4
+Counting tags : RH24SEDLTS-PAP2-R2S1
+Counting tags : RH24SEDLTS-PAP2-R2S2
+Counting tags : RH24SEDLTS-PAP2-R2S3
+Counting tags : RH24SEDLTS-PAP2-R2S4
+- [STEP 7] : Top 5 Tag Motifs -
+Top 5 motifs : /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2/3_TagFrequencies/Top5
+==========================================
+Diagnostic termine avec succes
+Results : /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2
+==========================================

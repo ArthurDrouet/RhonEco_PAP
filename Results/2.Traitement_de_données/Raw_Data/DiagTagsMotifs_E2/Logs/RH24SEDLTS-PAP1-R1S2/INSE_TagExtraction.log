@@ -1,0 +1,82 @@
+This is cutadapt 3.5 with Python 3.10.6
+Command line parameters: -j 8 -e 2 --no-indels -Z --action=trim -a RGACGAGAAGACCCTATARA;min_overlap=20 -A ACGCTGTTATCCCTAARGTA;min_overlap=20 --discard-untrimmed --pair-filter=any -o /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2/2_TagExtraction/RH24SEDLTS-PAP1-R1S2/INSE_R1.fastq.gz -p /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2/2_TagExtraction/RH24SEDLTS-PAP1-R1S2/INSE_R2.fastq.gz /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2/1_TaxaDemultiplexing/RH24SEDLTS-PAP1-R1S2/INSE_INSE_R1.fastq.gz /beegfs/home/adrouet/RHONECO/MB_PAP_LTS_MultiTaxa/Results/2.Traitement_de_données/Raw_Data/DiagTagsMotifs_E2/1_TaxaDemultiplexing/RH24SEDLTS-PAP1-R1S2/INSE_INSE_R2.fastq.gz
+Processing reads on 8 cores in paired-end mode ...
+Finished in 0.31 s (14 µs/read; 4.24 M reads/minute).
+
+=== Summary ===
+
+Total read pairs processed:             21,682
+  Read 1 with adapter:                  21,682 (100.0%)
+  Read 2 with adapter:                  21,682 (100.0%)
+
+== Read fate breakdown ==
+Pairs discarded as untrimmed:                0 (0.0%)
+Pairs written (passing filters):        21,682 (100.0%)
+
+Total basepairs processed:     7,588,700 bp
+  Read 1:     3,794,350 bp
+  Read 2:     3,794,350 bp
+Total written (filtered):        346,444 bp (4.6%)
+  Read 1:       173,217 bp
+  Read 2:       173,227 bp
+
+=== First read: Adapter 1 ===
+
+Sequence: RGACGAGAAGACCCTATARA; Type: regular 3'; Length: 20; Trimmed: 21682 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.2%
+  C: 65.3%
+  G: 0.1%
+  T: 34.5%
+  none/other: 0.0%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+120	1	0.0	2	1
+136	1	0.0	2	1
+153	1	0.0	2	1
+166	40	0.0	2	35 4 1
+167	21335	0.0	2	20981 350 4
+168	270	0.0	2	251 12 7
+169	19	0.0	2	19
+170	7	0.0	2	6 1
+171	3	0.0	2	2 0 1
+172	2	0.0	2	2
+173	2	0.0	2	2
+175	1	0.0	2	1
+
+
+=== Second read: Adapter 2 ===
+
+Sequence: ACGCTGTTATCCCTAARGTA; Type: regular 3'; Length: 20; Trimmed: 21682 times
+
+Minimum overlap: 20
+No. of allowed errors:
+1-9 bp: 0; 10-19 bp: 1; 20 bp: 2
+
+Bases preceding removed adapters:
+  A: 0.1%
+  C: 65.3%
+  G: 0.1%
+  T: 34.5%
+  none/other: 0.0%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+149	1	0.0	2	1
+162	1	0.0	2	1
+163	1	0.0	2	1
+165	1	0.0	2	1
+166	31	0.0	2	23 6 2
+167	21403	0.0	2	19427 1898 78
+168	218	0.0	2	199 10 9
+169	17	0.0	2	13 1 3
+170	4	0.0	2	2 1 1
+171	3	0.0	2	2 1
+173	1	0.0	2	1
+174	1	0.0	2	0 0 1
