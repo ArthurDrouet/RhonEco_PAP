@@ -11,7 +11,7 @@
 # Logs SLURM et fichiers temporaires
 # *.out
 # *.err
-# *.log
+*.log
 *.tmp
 
 # Fichiers R temporaires
