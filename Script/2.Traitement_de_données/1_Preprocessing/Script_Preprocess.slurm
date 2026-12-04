@@ -57,7 +57,10 @@ DATA="Raw_Data" # Raw_Data ou Raw_miniData
 
 PRIMER_ERRORS=2
 TAG_ERRORS=1
+
 THREADS=8
+DEMUX_THREADS=1
+
 RUN_QUALITY_CHECK="YES" # YES ou NO
 
 INDIR="$WORKDIR/Data/$DATA"
@@ -172,7 +175,7 @@ for R1 in "${R1_FILES[@]}"; do
     # {name1}/{name2} : noms des adaptateurs détectés dans R1/R2.
     # Les couples discordants et unknown sont conservés pour le comptage.
     if [[ "$SAMPLE" == RH* ]]; then
-        cutadapt -j "$THREADS" -e "$PRIMER_ERRORS" --no-indels --action=none \
+        cutadapt -j "$DEMUX_THREADS" -e "$PRIMER_ERRORS" --no-indels --action=none \
             -a "DIA=${FORWARD_PRIMER_DIA};min_overlap=${#FORWARD_PRIMER_DIA}" \
             -A "DIA=${REVERSE_PRIMER_DIA};min_overlap=${#REVERSE_PRIMER_DIA}" \
             -a "INSE=${FORWARD_PRIMER_INSE};min_overlap=${#FORWARD_PRIMER_INSE}" \
@@ -200,7 +203,7 @@ for R1 in "${R1_FILES[@]}"; do
             INPUT_R1="$R1"
             INPUT_R2="$R2"
             PREFIX="$SAMPLE"
-            REPS=(A B C) # C conservé pour les non-RH ; présence à confirmer.
+            REPS=(A B C) # C conservé pour les Dia non-RH ; présence à confirmer - more information in Diag
         fi
 
         # FISH : deux tags distincts sur chaque read.
@@ -238,7 +241,7 @@ for R1 in "${R1_FILES[@]}"; do
         # Une substitution par tag, sans indels : les tags ancrés ont 8 nt.
         # Cutadapt choisit indépendamment les tags de R1 et R2 ; seuls les
         # couples autorisés sont conservés dans la boucle suivante.
-        cutadapt -j "$THREADS" -e "$TAG_ERRORS" --no-indels \
+        cutadapt -j "$DEMUX_THREADS" -e "$TAG_ERRORS" --no-indels \
             "${TAG_ARGS[@]}" \
             -o "$TAGTMP/{name1}_{name2}_R1.fastq.gz" \
             -p "$TAGTMP/{name1}_{name2}_R2.fastq.gz" \
@@ -325,7 +328,7 @@ for R1 in "$DEMULTDIR"/*_R1_Demultiplexed.fastq.gz; do
     # --discard-untrimmed + --pair-filter=any : rejeter la paire si une
     # des lectures n'a pas l'amorce obligatoire. Le tag a déjà été retiré.
     # Pas de filtre de longueur ici : contrôle des longueurs et de la qualité avant DADA2.
-    cutadapt -j "$THREADS" -e "$PRIMER_ERRORS" --no-indels \
+    cutadapt -j "$DEMUX_THREADS" -e "$PRIMER_ERRORS" --no-indels \
         "${PRIMER_ARGS[@]}" --discard-untrimmed --pair-filter=any \
         -o "$RMPRIMERDIR/${PREFIX}_R1_RemovePrimer.fastq.gz" \
         -p "$RMPRIMERDIR/${PREFIX}_R2_RemovePrimer.fastq.gz" \
