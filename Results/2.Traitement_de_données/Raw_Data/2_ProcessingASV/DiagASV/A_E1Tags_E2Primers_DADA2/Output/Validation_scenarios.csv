@@ -1,0 +1,13 @@
+"Group","Scenario","TruncLen_F","TruncLen_R","MaxEE_F","MaxEE_R"
+"DB_DIA","Strict",0,0,1,2
+"DB_DIA","Intermediate",0,0,2,4
+"DB_DIA","Permissive",0,0,5,5
+"RH_DIA","Strict",0,0,1,2
+"RH_DIA","Intermediate",0,0,2,4
+"RH_DIA","Permissive",0,0,5,5
+"RH_INSE","Strict",0,0,0.5,1
+"RH_INSE","Intermediate",0,0,1,2
+"RH_INSE","Permissive",0,0,2,4
+"RH_FISH","Strict",0,0,0.5,0.5
+"RH_FISH","Intermediate",0,0,1,1
+"RH_FISH","Permissive",0,0,2,2
