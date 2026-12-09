@@ -432,7 +432,7 @@ SavePlot(P_Joint3,"08_Joint_TruncLen_MaxEE",16,10); SavePlot(P_Var,"09_Joint_Var
 #### 7. Diagnostic minLen (FISH) ####
 log_msg("7. Diagnostic minLen FISH - DADA2 paired-end")
 # Valeurs exploratoires, pas une définition de la longueur biologique de FISH.
-MinLen_values <- c(20,30,40,50,55,60,65,70)
+MinLen_values <- c(50,55,60,61,62,63,64,65,66,67,68,69,70)
 Fish <- Subset[Subset$Group=="RH_FISH",,drop=FALSE]
 MinRows <- list()
 for (L in MinLen_values) {
