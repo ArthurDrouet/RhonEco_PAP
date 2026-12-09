@@ -74,6 +74,7 @@ Export <- function(x, name) {
 SavePlot <- function(p, name, w=12, h=8) {
   ggsave(file.path(OUTPUTDIR,"Figure",paste0(name,".pdf")), p, width=w, height=h, units="in")
 }
+
 log_msg("0. Configuration | dada2", as.character(packageVersion("dada2")), "| Quick:", Quick)
 log_msg("N_files:", N_files, "N_reads:", N_reads, "Seed:", Seed,
         "minLen:", MinLen, "truncQ:", TruncQ, "maxN:", MaxN, "rm.phix:", RmPhiX)
@@ -85,8 +86,10 @@ fnFs <- sort(list.files(INPUTDIR, pattern="_R1_RemovePrimer\\.fastq(\\.gz)?$", f
 fnRs <- sort(list.files(INPUTDIR, pattern="_R2_RemovePrimer\\.fastq(\\.gz)?$", full.names=TRUE))
 sample.names <- sub("_R1_RemovePrimer\\.fastq(\\.gz)?$", "", basename(fnFs))
 sample.names_R <- sub("_R2_RemovePrimer\\.fastq(\\.gz)?$", "", basename(fnRs))
+
 stopifnot(length(fnFs)>0, !anyDuplicated(sample.names), !anyDuplicated(sample.names_R),
           setequal(sample.names, sample.names_R))
+
 # Appariement explicite par nom, plutôt que de supposer que le tri suffit.
 fnRs <- fnRs[match(sample.names, sample.names_R)]
 log_msg("Samples detected:", length(sample.names))

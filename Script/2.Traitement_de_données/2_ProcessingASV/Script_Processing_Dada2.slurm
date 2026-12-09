@@ -10,9 +10,6 @@
 # Equipe : Johan PANSU (LEHNA, CNRS), Arthur DROUET (RIVERLY, INRAE), David EME (RIVERLY, INRAE), Maxime LOGEZ (RIVERLY, INRAE), Mathieu TOCABEN (LEHNA, CNRS)
 # Titre :  Preprocess Script
 
-# Objectif :
-# Utiliser Dada2 pour nettoyer les séquences et obetenur des ASVs.
-
 # Steps of Processing :
 # 1. Paths and working directory
 # 2. Sample names
@@ -25,31 +22,25 @@
 # 9. Export
 # 10. Save Image
 
+# Objectif :
+# Utiliser Dada2 pour nettoyer les séquences et obetenur des ASVs.
 
-### 1. Paths and working directory ####
-cat("1. Paths and working directory\n")
+#### 0. Configuration ####
+ROOT <- "c:/Users/adrouet/Documents/RhonEco/MB_PAP_LTS_MultiTaxa"
+setwd(ROOT)
+Data <- "Raw_Data" # ou Raw_MiniData
+WORKDIR <- file.path("Results", "2.Traitement_de_données", Data)
+RAWDATA <- file.path("Data", Data)
+INPUTDIR <- file.path(WORKDIR, "1_Preprocessing", "A_E1Tags_E2Primers", "RemovePrimer")
 
-# Load directory
-setwd("/beegfs/data/adrouet/Stage_Lehna/MicroLones_Git")
+# Nouveau dossier pour ne pas écraser les résultats des simulations précédentes.
+OUTPUTDIR <- file.path(WORKDIR, "2_ProcessingASV", "A_E1Tags_E2Primers")
 
-WORKDIR   <- "Results/ASV"
-SCRIPTDIR <- "/beegfs/home/adrouet/Stage_Lehna/MicroLones_Git/Scripts/ASV/2_ProcessingASV"
-path      <- file.path(WORKDIR, "Demultiplex", "1_Preprocessing", "RemovePrimer")
-outdir    <- file.path(WORKDIR, "Demultiplex", "2_ProcessingASV_250180_24", "Dada2")
+for (Folder in c("Obj", "Figure", "Output", "Log", "Subset")) {
+  dir.create(file.path(OUTPUTDIR, Folder), recursive = TRUE, showWarnings = FALSE)
+}
 
-dir.create(outdir, recursive = TRUE, showWarnings = FALSE)
-dir.create(file.path(outdir, "Filt"),   recursive = TRUE, showWarnings = FALSE)
-dir.create(file.path(outdir, "Obj"),    recursive = TRUE, showWarnings = FALSE)
-dir.create(file.path(outdir, "Figure"), recursive = TRUE, showWarnings = FALSE)
-dir.create(file.path(outdir, "Output"),   recursive = TRUE, showWarnings = FALSE)
-dir.create(file.path(outdir, "Log"),   recursive = TRUE, showWarnings = FALSE)
-
-# LOG 
-LOGFILE <- file.path(outdir, "Log", "Dada2.log")
-sink(LOGFILE, split = TRUE)
-on.exit({
-  sink()
-}, add = TRUE)
+LOGFILE <- file.path(OUTPUTDIR, "Log", "Processing_Dada2.log")
 
 # Optional: save/load the full R session (useful as a checkpoint)
 # save.image(file = file.path(SCRIPTDIR, "Script_Dada2.RData"))
@@ -62,10 +53,27 @@ library(ggplot2)
 cat("ggplot2 version:", as.character(packageVersion("ggplot2")), "\n")
 library(ShortRead)
 cat("ShortRead version:", as.character(packageVersion("ShortRead")), "\n")
+library(dplyr)
+cat("dplyr version:", as.character(packageVersion("dplyr")), "\n")
+library(patchwork)
+cat("patchwork version:", as.character(packageVersion("patchwork")), "\n")
 
 # Fonction
-############################################################################################
-############################################################################################
+
+log_msg <- function(...) {
+  txt <- paste(..., collapse=" ")
+  cat(txt, "\n")
+  cat(txt, "\n", file=LOGFILE, append=TRUE)
+}
+
+Export <- function(x, name) {
+  write.csv(x, file.path(OUTPUTDIR,"Output",paste0(name,".csv")), row.names=FALSE)
+}
+
+SavePlot <- function(p, name, w=12, h=8) {
+  ggsave(file.path(OUTPUTDIR,"Figure",paste0(name,".pdf")), p, width=w, height=h, units="in")
+}
+
 plot_EE <- function(fq_paths, out_pdf, title) {
   EE_all <- numeric()
   cat("Computing EE:", title, "\n")
@@ -94,74 +102,70 @@ plot_EE <- function(fq_paths, out_pdf, title) {
 ############################################################################################
 ############################################################################################
 
-
 ### 2. Sample names & Errors diagnostic ####
 cat("2. Sample names & Errors diagnostic\n")
-
-fnFs <- sort(list.files(path, pattern = "_R1_RemovePrimer\\.fastq(\\.gz)?$", full.names = TRUE))
-fnRs <- sort(list.files(path, pattern = "_R2_RemovePrimer\\.fastq(\\.gz)?$", full.names = TRUE))
+fnFs <- sort(list.files(INPUTDIR, pattern="_R1_RemovePrimer\\.fastq(\\.gz)?$", full.names=TRUE))
+fnRs <- sort(list.files(INPUTDIR, pattern="_R2_RemovePrimer\\.fastq(\\.gz)?$", full.names=TRUE))
 
 cat("Forward:", length(fnFs), " | Reverse:", length(fnRs), "\n")
 
 sample.names <- sub("_R1_RemovePrimer\\.fastq(\\.gz)?$", "", basename(fnFs))
 cat("Samples detected:", length(sample.names), "\n")
 
-RUN_FULL <- FALSE
-if (RUN_FULL) {
-
-RUN_FULL <- FALSE
-if (RUN_FULL) {
-
-#Quality profile
-# Forward
-pdf(file.path(outdir, "Figure", "QualityProfile_Forward_files.pdf"),
-    width = 12, height = 8)
-plotQualityProfile(fnFs[1:6])
-dev.off()
-cat("Saved: QualityProfile_Forward_files.pdf\n")
-
-# Reverse
-pdf(file.path(outdir, "Figure", "QualityProfile_Reverse_files.pdf"),
-    width = 12, height = 8)
-plotQualityProfile(fnRs[1:6])
-dev.off()
-cat("Saved: QualityProfile_Reverse_files.pdf\n")
-
-# EE distribution GLOBAL — Forward (all samples pooled)
-plot_EE(fnFs,
-        file.path(outdir, "Figure", "EE_Forward_PREFILT.pdf"),
-        "Forward EE PRE FILTER")
-
-# EE distribution GLOBAL — Reverse (all samples pooled)
-plot_EE(fnRs,
-        file.path(outdir, "Figure", "EE_Reverse_PREFILT.pdf"),
-        "Reverse EE PRE FILTER")
-
-}
-
 ### 3. Filter & trim ####
 cat("3. Filter & trim\n")
 
-filtFs <- file.path(outdir, "Filt", paste0(sample.names, "_F_filt.fastq.gz"))
-filtRs <- file.path(outdir, "Filt", paste0(sample.names, "_R_filt.fastq.gz"))
+# Output files
+filtFs <- file.path(OUTPUTDIR, "Filt", paste0(sample.names, "_F_filt.fastq.gz"))
+filtRs <- file.path(OUTPUTDIR, "Filt", paste0(sample.names, "_R_filt.fastq.gz"))
+
 names(filtFs) <- sample.names
 names(filtRs) <- sample.names
 
-out <- filterAndTrim(
-  fnFs, filtFs,
-  fnRs, filtRs,
-  truncLen = c(250, 180),
-  maxN = 0,
-  maxEE = c(2, 4),
-  truncQ = 2,
-  rm.phix = TRUE,
-  compress = TRUE,
-  multithread = TRUE
-)
+# Initialize output list
+out_list <- list()
+
+# Loop over samples
+for (Sample in sample.names) {
+  
+  # Filtering parameters according to the marker
+  if (grepl("^RH", Sample) & grepl("_FISH_", Sample)) {
+    
+    MaxEE <- c(1, 1)
+    
+  } else {
+    
+    MaxEE <- c(2, 2)
+    
+  }
+  
+  # Display current sample and parameters
+  cat(Sample, "| maxEE:", MaxEE, "\n")
+  
+  # Filter and trim
+  out_list[[Sample]] <- filterAndTrim(
+    fnFs[match(Sample, sample.names)],
+    filtFs[Sample],
+    fnRs[match(Sample, sample.names)],
+    filtRs[Sample],
+    truncLen = c(0, 0),
+    maxN = 0,
+    maxEE = MaxEE,
+    minLen = 20,
+    truncQ = 2,
+    rm.phix = TRUE,
+    compress = TRUE,
+    multithread = FALSE
+  )
+}
+
+# Combine filtering results
+out <- do.call(rbind, out_list)
+rownames(out) <- sample.names
 
 print(head(out))
-saveRDS(out, file.path(outdir, "Obj", "filterAndTrim_out.rds"))
-write.csv(out, file.path(outdir, "Output", "post.filt.csv"), quote = FALSE)
+saveRDS(out, file.path(OUTPUTDIR, "Obj", "filterAndTrim_out.rds"))
+write.csv(out, file.path(OUTPUTDIR, "Output", "post.filt.csv"), quote = FALSE)
 
 # Keep only samples with reads after filtering (2nd column) AND existing files
 keep_idx <- out[, 2] > 0
@@ -180,19 +184,151 @@ cat("Samples kept:", length(sample.names), "\n")
 ### 4. Learn errors ####
 cat("4. Learn errors\n")
 
-errF <- learnErrors(filtFs, multithread = TRUE)
-errR <- learnErrors(filtRs, multithread = TRUE)
+errF <- learnErrors(filtFs, nbases = 1e8, randomize = TRUE, multithread = TRUE)
+errR <- learnErrors(filtRs, nbases = 1e8, randomize = TRUE, multithread = TRUE)
 
-saveRDS(errF, file.path(outdir, "Obj", "errF.rds"))
-saveRDS(errR, file.path(outdir, "Obj", "errR.rds"))
+saveRDS(errF, file.path(OUTPUTDIR, "Obj", "errF.rds"))
+saveRDS(errR, file.path(OUTPUTDIR, "Obj", "errR.rds"))
 
-pdf(file.path(outdir, "Figure", "DADA2_ErrorModels.pdf"), width = 8, height = 6)
+pdf(file.path(OUTPUTDIR, "Figure", "DADA2_ErrorModels.pdf"), width = 8, height = 6)
 plotErrors(errF, nominalQ = TRUE)
 plotErrors(errR, nominalQ = TRUE)
 dev.off()
 
+## DIAG err modele :
+# sum(errF$trans)
+# sum(errR$trans)
+# errF$err_out
+# errR$err_out
+# # Distribution des scores de qualité
+# QualityDistribution <- data.frame(
+#   Q = as.numeric(colnames(errF$trans)),
+#   Forward = colSums(errF$trans),
+#   Reverse = colSums(errR$trans)
+# )
+# 
+# # Proportion des bases pour chaque score
+# QualityDistribution$Forward_pct <-
+#   QualityDistribution$Forward / sum(QualityDistribution$Forward) * 100
+# 
+# QualityDistribution$Reverse_pct <-
+#   QualityDistribution$Reverse / sum(QualityDistribution$Reverse) * 100
+# 
+# print(QualityDistribution)
+# 
+# # Diagnostic of observed and estimated error rates
+# 
+# ErrorDiag <- function(err, Direction) {
+#   
+#   Trans <- err$trans
+#   Model <- err$err_out
+#   
+#   # Identify correct nucleotide calls
+#   Correct <- c("A2A", "C2C", "G2G", "T2T")
+#   
+#   # Number of bases
+#   Total <- colSums(Trans)
+#   
+#   # Number of observed substitutions
+#   Errors <- Total - colSums(Trans[Correct, ])
+#   
+#   # Observed error probability
+#   Observed <- Errors / Total
+#   
+#   # Estimated error probability
+#   Estimated <- rep(0, ncol(Trans))
+#   
+#   for (Base in c("A", "C", "G", "T")) {
+#     
+#     Rows <- grepl(paste0("^", Base, "2"), rownames(Trans))
+#     
+#     N <- colSums(Trans[Rows, ])
+#     
+#     P <- 1 - Model[paste0(Base, "2", Base), ]
+#     
+#     Estimated <- Estimated + N * P
+#   }
+#   
+#   Estimated <- Estimated / Total
+#   
+#   Q <- as.numeric(colnames(Trans))
+#   
+#   data.frame(
+#     Direction = Direction,
+#     Q = Q,
+#     N_Bases = Total,
+#     N_Errors = Errors,
+#     Observed = Observed,
+#     Estimated = Estimated,
+#     Theoretical = 10^(-Q / 10)
+#   )
+# }
+# 
+# ErrorStats <- rbind(
+#   ErrorDiag(errF, "Forward"),
+#   ErrorDiag(errR, "Reverse")
+# )
+# 
+# ErrorStats <- subset(ErrorStats, N_Bases > 0)
+# 
+# print(subset(ErrorStats, Q >= 34))
 
-### 5. Denoise ####
+### 4.2. Sensitivity analysis ####
+
+RunSensitivity <- TRUE
+
+if (RunSensitivity) {
+  
+  cat("4.2. Sensitivity analysis\n")
+  
+  # Learn Forward errors with 500 million bases
+  set.seed(Seed)
+  
+  errF_test <- learnErrors(
+    filtFs,
+    nbases = 5e8,
+    randomize = TRUE,
+    multithread = TRUE
+  )
+  
+  # Learn Reverse errors with 500 million bases
+  set.seed(Seed)
+  
+  errR_test <- learnErrors(
+    filtRs,
+    nbases = 5e8,
+    randomize = TRUE,
+    multithread = TRUE
+  )
+  
+  # Save error models
+  saveRDS(errF_test, file.path(OUTPUTDIR, "Obj", "errF_5e8.rds"))
+  saveRDS(errR_test, file.path(OUTPUTDIR, "Obj", "errR_5e8.rds"))
+  
+  # Compare error models
+  pdf(
+    file.path(OUTPUTDIR, "Figure", "DADA2_ErrorModels_Comparison.pdf"),
+    width = 12,
+    height = 10
+  )
+  
+  print(plotErrors(errF, nominalQ = TRUE) +
+          ggplot2::ggtitle("Forward - 1e8"))
+  
+  print(plotErrors(errF_test, nominalQ = TRUE) +
+          ggplot2::ggtitle("Forward - 5e8"))
+  
+  print(plotErrors(errR, nominalQ = TRUE) +
+          ggplot2::ggtitle("Reverse - 1e8"))
+  
+  print(plotErrors(errR_test, nominalQ = TRUE) +
+          ggplot2::ggtitle("Reverse - 5e8"))
+  
+  dev.off()
+  
+}
+
+## 5. Denoise ####
 cat("5. Denoise\n")
 
 dadaFs <- dada(filtFs, err = errF, multithread = TRUE)
