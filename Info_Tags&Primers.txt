@@ -1,25 +1,46 @@
-Information pour les Tags et Primers utilisées.
+Informations sur les tags et les amorces utilisés – PAP
+Diatomées (DIA)
+Marqueur : Baci01 – ARNr 18S nucléaire
+Référence : Taberlet et al. (2018)
 
-Diatomées:
-amorces F: ATTCCAGCTCCAATAGCGTA
-amorces R: CTTTRAACRCKCTRATTTYTTCAC
-tag 1 : gtctcgtc
-tag 2 : gaacgacc
-tag 3 : ctacttac
-combinaisons utilisées: tag1-tag1 (replicat '_a'), tag2-tag2 (replicat '_b'), tag3-tag3 (replicat '_c')
+Amorces (5′–3′) :
+- Forward (Baci01-F) : ATTCCAGCTCCAATAGCGTA
+- Reverse (Baci01-R) : CTTTRAACRCKCTRATTTYTTCAC
+Tags :
+- Tag 1 : GTCTCGTC
+- Tag 2 : GAACGACC
+- Tag 3 : CTACTTAC
+Combinaisons utilisées :
+- Réplicat _a : tag1-tag1
+- Réplicat _b : tag2-tag2
+- Réplicat _c : tag3-tag3
+Insectes (INSE)
+Marqueur : Inse01 – ARNr 16S mitochondrial
+Références : Elbrecht et al. (2016) ; Taberlet et al. (2018)
 
-Insecte:
-amorces F: RGACGAGAAGACCCTATARA
-amorces R: ACGCTGTTATCCCTAARGTA
-tag 1 : aaggacac
-tag 2 : gatcgcat
-tag 3 : ccagtagc
-combinaisons utilisées: tag1-tag1 (replicat '_a'), tag2-tag2 (replicat '_b'), tag3-tag3 (replicat '_c')
+Amorces (5′–3′) :
+- Forward (Inse01-F) : RGACGAGAAGACCCTATARA
+- Reverse (Inse01-R) : ACGCTGTTATCCCTAARGTA
+Tags :
+- Tag 1 : AAGGACAC
+- Tag 2 : GATCGCAT
+- Tag 3 : CCAGTAGC
+Combinaisons utilisées :
+- Réplicat _a : tag1-tag1
+- Réplicat _b : tag2-tag2
+- Réplicat _c : tag3-tag3
+Poissons (FISH)
+Marqueur : Teleo – ARNr 12S mitochondrial
+Référence : Valentini et al. (2016)
 
-Poisson:
-amorces F: ACACCGCCCGTCACTCT
-amorces R: CTTCCGGTACACTTACCATG
-tag 2 : tcgttcac
-tag 3 : ttcgtgct
-combinaisons utilisées: tag2-tag3 (replicat '_a'), tag2-tag2 (replicat '_b'), tag3-tag3 (replicat '_c')
-Pour la combinaison tag2-tag3, tu peux écrire 'tcgttcac:ttcgtgct' dans le fichier de demultiplexage.
+Amorces (5′–3′) :
+- Forward (Teleo-F) : ACACCGCCCGTCACTCT
+- Reverse (Teleo-R) : CTTCCGGTACACTTACCATG
+Tags :
+- Tag 2 : TCGTTCAC
+- Tag 3 : TTCGTGCT
+Combinaisons utilisées :
+- Réplicat _a : tag2-tag3
+- Réplicat _b : tag2-tag2
+- Réplicat _c : tag3-tag3
+Pour la combinaison tag2-tag3, écrire TCGTTCAC:TTCGTGCT dans le fichier de démultiplexage.
