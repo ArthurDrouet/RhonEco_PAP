@@ -43,8 +43,8 @@ for (Folder in c("Obj", "Figure", "Output", "Log", "Subset")) {
 LOGFILE <- file.path(OUTPUTDIR, "Log", "Processing_Dada2.log")
 
 # Optional: save/load the full R session (useful as a checkpoint)
-# save.image(file = file.path(SCRIPTDIR, "Script_Dada2.RData"))
-# RDATA <- file.path(SCRIPTDIR, "Script_Dada2.RData")
+# save.image(file = file.path(OUTPUTDIR, "Script_Dada2.RData"))
+# RDATA <- file.path(OUTPUTDIR, "Script_Dada2.RData")
 
 # Load Package Dada2
 library(dada2)

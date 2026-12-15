@@ -125,7 +125,7 @@ echo "- [STEP 2] : Select Primer & Tag -"
 # Les tags sont les séquences observées dans les reads, pas leurs reverse complements.
 # Numéros 1/2/3 = réplicats PCR A/B/C. Les lettres IUPAC des amorces
 # dégénérées sont interprétées par Cutadapt (R, Y, K...).
-# Diatomees
+# Diatomees 18s
 FORWARD_PRIMER_DIA="ATTCCAGCTCCAATAGCGTA"
 REVERSE_PRIMER_DIA="CTTTRAACRCKCTRATTTYTTCAC"
 TAG_DIA_1_R1="GTCTCGTC"
@@ -135,7 +135,7 @@ TAG_DIA_2_R2="GAACGACC"
 TAG_DIA_3_R1="CTACTTAC"
 TAG_DIA_3_R2="CTACTTAC"
 
-# Insectes
+# Insectes 16s
 FORWARD_PRIMER_INSE="RGACGAGAAGACCCTATARA"
 REVERSE_PRIMER_INSE="ACGCTGTTATCCCTAARGTA"
 TAG_INSE_1_R1="AAGGACAC"
@@ -145,7 +145,7 @@ TAG_INSE_2_R2="GATCGCAT"
 TAG_INSE_3_R1="CCAGTAGC"
 TAG_INSE_3_R2="CCAGTAGC"
 
-# Poissons : A asymetrique, B et C symetriques
+# Poissons : 12s
 FORWARD_PRIMER_FISH="ACACCGCCCGTCACTCT"
 REVERSE_PRIMER_FISH="CTTCCGGTACACTTACCATG"
 TAG_FISH_1_R1="TCGTTCAC"
