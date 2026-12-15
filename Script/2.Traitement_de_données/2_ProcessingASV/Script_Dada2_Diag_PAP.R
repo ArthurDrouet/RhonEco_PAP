@@ -15,22 +15,25 @@
 #### 0. Configuration ####
 ROOT <- "c:/Users/adrouet/Documents/RhonEco/MB_PAP_LTS_MultiTaxa"
 setwd(ROOT)
+
 Data <- "Raw_Data" # ou Raw_MiniData
+
 WORKDIR <- file.path("Results", "2.Traitement_de_données", Data)
 RAWDATA <- file.path("Data", Data)
+
 INPUTDIR <- file.path(WORKDIR, "1_Preprocessing", "A_E1Tags_E2Primers", "RemovePrimer")
-# Nouveau dossier pour ne pas écraser les résultats des simulations précédentes.
+
 OUTPUTDIR <- file.path(WORKDIR, "2_ProcessingASV", "DiagASV", "A_E1Tags_E2Primers_DADA2")
+
 for (Folder in c("Obj", "Figure", "Output", "Log", "Subset")) {
   dir.create(file.path(OUTPUTDIR, Folder), recursive = TRUE, showWarnings = FALSE)
 }
+
 library(dada2)
 library(ShortRead)
 library(ggplot2)
 library(dplyr)
 library(patchwork)
-# Mode séquentiel : évite les problèmes de processus sous Windows.
-BiocParallel::register(BiocParallel::SerialParam())
 
 # Paramètres d'échantillonnage
 Quick <- FALSE # TRUE : petit test de fonctionnement. FALSE : diagnostic plus approfondi.

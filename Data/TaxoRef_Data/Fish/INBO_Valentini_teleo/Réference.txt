@@ -1,0 +1,5 @@
+https://zenodo.org/records/10422227?utm_source=chatgpt.com&preview_file=species_INBO_teleo.csv
+
+Halfmaerten, D., Verschelde, P., Haegeman, A., Neyrinck, S., Verschaeve, L., Van Breusegem, A., Van Liefferinge, N., Geeraerts, C., Van Driessche, C., & Brys, R. (2023). 
+12S metabarcoding reference data from the Research Institute for Nature and Forest (INBO) (Version 20230906) [Dataset]. Zenodo. 
+https://doi.org/10.5281/zenodo.10422227
