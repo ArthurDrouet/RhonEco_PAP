@@ -10,7 +10,7 @@ set -euo pipefail
 
 ### 1. Paths ####
 # Project root
-WORKDIR="C:/Users/adrouet/Documents/RhonEco/MB_PAP_LTS_MultiTaxa"
+WORKDIR="/mnt/c/Users/adrouet/Documents/RhonEco/MB_PAP_LTS_MultiTaxa"
 cd "$WORKDIR"
 
 # ASV sequences
