@@ -10,14 +10,17 @@ set -euo pipefail
 
 ### 1. Paths ####
 # Project root
-WORKDIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"
+WORKDIR="C:/Users/adrouet/Documents/RhonEco/MB_PAP_LTS_MultiTaxa"
 cd "$WORKDIR"
 
-ASV="Results/2.Traitement_de_données/Raw_Data/2_ProcessingASV/A_E1Tags_E2Primers/Output/ASV_NoChim_RH_FISH.fasta"
+# ASV sequences
+ASV="$WORKDIR/Results/2.Traitement_de_données/Raw_Data/2_ProcessingASV/A_E1Tags_E2Primers/Output/ASV_NoChim_RH_FISH.fasta"
 
-DB="Data/TaxoRef_Data/Fish/INBO_Valentini_teleo/all_seqs_INBO_Valentini_teleo_amplified.fasta"
+# Reference database
+DB="$WORKDIR/Data/TaxoRef_Data/Fish/INBO_Valentini_teleo/all_seqs_INBO_Valentini_teleo_amplified.fasta"
 
-OUT="Results/2.Traitement_de_données/Raw_Data/3_TaxonomicAssignment/A_E1Tags_E2Primers/FISH/INBO_Valentini_teleo"
+# Output directory
+OUT="$WORKDIR/Results/2.Traitement_de_données/Raw_Data/3_TaxonomicAssignment/A_E1Tags_E2Primers/FISH/INBO_Valentini_teleo"
 
 mkdir -p "$OUT"
 
